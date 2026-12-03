@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmedabad Route Optimizer</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <div id="map" class="map"></div>
+
+    <!-- Simple Ahmedabad search bar -->
+    <div class="city-bar">
+        <button class="menu-button" type="button" aria-label="Menu">☰</button>
+        <span>Ahmedabad</span>
+    </div>
+
+    <!-- Route controls -->
+    <section class="route-card" aria-label="Route search">
+
+        <div class="route-row">
+            <span class="route-dot start">A</span>
+
+            <div class="field">
+                <label for="start">From</label>
+                <select id="start">
+                    <option value="">Choose a landmark</option>
+                    {% for landmark in landmarks %}
+                    <option value="{{ landmark.landmark_id }}">
+                        {{ landmark.name }}{% if landmark.type %} — {{ landmark.type }}{% endif %}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <div class="route-connector"></div>
+
+        <div class="route-row">
+            <span class="route-dot end">B</span>
+
+            <div class="field">
+                <label for="destination">To</label>
+                <select id="destination">
+                    <option value="">Choose a landmark</option>
+                    {% for landmark in landmarks %}
+                    <option value="{{ landmark.landmark_id }}">
+                        {{ landmark.name }}{% if landmark.type %} — {{ landmark.type }}{% endif %}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <div class="time-block">
+            <div class="time-heading">
+                <span>Travel time</span>
+
+                <label class="current-toggle">
+                    <input id="use-current" type="checkbox" checked>
+                    <span>Use current time</span>
+                </label>
+            </div>
+
+            <div class="datetime-grid">
+                <div>
+                    <label for="date">Date</label>
+                    <input id="date" type="date">
+                </div>
+
+                <div>
+                    <label for="time">Time</label>
+                    <input id="time" type="time">
+                </div>
+            </div>
+
+            <div id="datetime-helper" class="helper">
+                Current Ahmedabad time will be used automatically.
+            </div>
+        </div>
+
+        <button id="find-route" class="find-button" type="button">
+            Find optimal route
+            <span>→</span>
+        </button>
+
+        <div id="error" class="error hidden"></div>
+    </section>
+
+    <!-- Route result -->
+    <section id="results" class="result-card hidden" aria-live="polite">
+
+        <button id="close-results"
+                class="close-button"
+                type="button"
+                aria-label="Close route result">×</button>
+
+        <div class="result-title">
+            <div id="route-title">Route</div>
+        </div>
+
+        <div class="result-metrics">
+            <div>
+                <span>Distance</span>
+                <strong id="distance">—</strong>
+            </div>
+
+            <div>
+                <span>Estimated time</span>
+                <strong id="estimated-time">—</strong>
+            </div>
+
+            <div>
+                <span>Traffic</span>
+                <strong id="traffic-result">—</strong>
+            </div>
+        </div>
+
+        <div class="result-locations">
+
+            <div class="location">
+                <span class="location-marker start-marker"></span>
+                <div>
+                    <small>START</small>
+                    <strong id="start-name">—</strong>
+                </div>
+            </div>
+
+            <div class="location-line"></div>
+
+            <div class="location">
+                <span class="location-marker end-marker"></span>
+                <div>
+                    <small>DESTINATION</small>
+                    <strong id="destination-name">—</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="junction-line">
+            <span id="start-junction">—</span>
+            <span>•</span>
+            <span id="destination-junction">—</span>
+        </div>
+    </section>
+
+    <div id="loading" class="loading hidden">
+        <span class="spinner"></span>
+        Calculating route…
+    </div>
+
+    <div class="map-tools">
+        <button id="center-ahmedabad" type="button" title="Center on Ahmedabad">◎</button>
+        <button id="toggle-landmarks" type="button" title="Toggle landmarks">★</button>
+    </div>
+
+    <div class="legend">
+        <div><span class="legend-route"></span> Optimized route</div>
+        <div><span class="legend-landmark"></span> Landmark</div>
+    </div>
+
+</div>
+
+<script>
+    window.landmarks = {{ landmarks | tojson }};
+</script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

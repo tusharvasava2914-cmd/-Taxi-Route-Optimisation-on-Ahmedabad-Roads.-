@@ -1,0 +1,2355 @@
+r_id,r_name,r_type,osm_way_count
+1,Underpass,trunk,20
+2,100 Ft. Road,primary,10
+3,100 Ft. Road / Anand nagar road,primary,4
+4,120 Circular Road,primary,8
+5,120 Feet Circular Road,primary,4
+6,120 Feet Ring Road,primary,47
+7,132 Ft. Ring Road,primary,22
+8,80 Feet Road,secondary,1
+9,Abacus Circle Sama,secondary,1
+10,Ahemdavad-Palanpur highway,primary,2
+11,Ahmadabad Vadodara Expressway,motorway,132
+12,Ahmdavad- rajkot hway,trunk,10
+13,Ahmedabad–Dholera Expressway,motorway,248
+14,Ahmedabad-Mehmdavad-Nadiad Road,primary,1
+15,Ahmedabad-Modasa Highway,primary,2
+16,Ahmedabad Palanpur State Highway SH41,trunk,82
+17,Ahmedabad-Patan Highway Road,primary,1
+18,Ahmedabad Zalod Highway,primary,1
+19,Airport Circle,primary,4
+20,Airport Road,primary,16
+21,Ajit Mill Circle Flyover,primary,8
+22,Akhbarnagar Underpass,primary,6
+23,Akhbarnagar Circle,primary,1
+24,Ambawadi Circle,secondary,1
+25,Amraiwadi Road,secondary,4
+26,ANAND VIDYA NAGAR ROAD,secondary,6
+27,Anjali Flyover,primary,6
+28,Anjali Cross Roads,primary,1
+29,Anupam Bridge | Kankaria Railway Overbridge,primary,4
+30,Ashok Bhatt Flyover,primary,6
+31,Ashram Road,primary,26
+32,Aslali Circle,trunk,7
+33,Astodia Darwaza cross road,primary,1
+34,Atal Flyover,primary,31
+35,Babu Jagjivanram Flyover,secondary,3
+36,Balishna-Visnagar Road,primary,2
+37,Balvantrai Mehta Road,primary,2
+38,Bazar road,secondary,1
+39,Bechraji-Harij Road,secondary,1
+40,Bechraji Road,primary,2
+41,Bhadaj Underpass,secondary,6
+42,Bhat Circle,trunk,1
+43,Bhavnagar road,trunk,1
+44,Borsad-Dhuvaran Road,secondary,19
+45,Broken Bridge,secondary,2
+46,BRTS CORRIDOR 132 FT RING ROAD,primary,2
+47,BULKHIDAS ROAD,secondary,1
+48,ByPass circle Shivala circle,primary,3
+49,C U Shah University Road,primary,7
+50,Chanakyapuri Flyover,secondary,6
+51,Channi Jakat Naka,trunk,1
+52,Chimanbhai patel Flyover,primary,6
+53,Chimanlal Girdharlal Road,primary,20
+54,CIMS Circle,secondary,1
+55,Commerce College Road,secondary,5
+56,Commerce Six Road Cricle,secondary,2
+57,Commerce Six Roads Circle,secondary,1
+58,CTM Flyover 1,primary,4
+59,CTM Flyover 2,primary,6
+60,Dabhoda Underpass,secondary,5
+61,Dadusar-Dholka Rd,secondary,2
+62,Dadusar-Kadipur Rd,secondary,1
+63,Darpan Circle / Crossroads,primary,1
+64,Davad Rd,secondary,1
+65,Dave Road,secondary,5
+66,Dehgam Circle,primary,1
+67,Dehgam - Gandhinagar Road,primary,16
+68,Dehgam - Gandhinnagar Road,secondary,1
+69,Dehgam -Kapadvanj Road,primary,2
+70,Delhi - Vadodara Expressway,motorway,82
+71,Dhandhuka-Dholera SIR road,primary,1
+72,Dharanidhar Flyover,primary,6
+73,Dholka Bypass Road,trunk,6
+74,Din Dayal Upadhyay Overbridge,secondary,6
+75,Doctor Ambedkar Bridge,primary,4
+76,Domestic Airport Road,secondary,2
+77,Dr. Ambedkar Flyover,secondary,4
+78,Dr. Ambedkar Circle,secondary,1
+79,Dr. Ambedkar Road,primary,2
+80,Dr. Jivraj Mehta Road,secondary,1
+81,Dr. Vikram Sarabhai Flyover,primary,6
+82,Dr. Vikram Sarabhai Road,secondary,9
+83,Drive-in Road,secondary,9
+84,Dudheshwar Circle,secondary,1
+85,Dudheshwar Road,secondary,2
+86,Duffnala Road,secondary,1
+87,Ellis Flyover,secondary,8
+88,Galaxy Cinema Under pass,secondary,3
+89,Gandhi Bridge,primary,2
+90,Gandhi Nagar bypass,secondary,2
+91,Gandhi Road,secondary,4
+92,Gandhinagar-Ahmedabad Highway,primary,21
+93,Gandhinagar Bypass Road,secondary,18
+94,Gandhinagar Road,trunk,3
+95,Gandhinagar-Sarkhej Highway,trunk,5
+96,GANESH CIRCLE.ANAND,trunk,1
+97,Gh-2 Circle,secondary,1
+98,GH-3 Circle,secondary,2
+99,GH-5 Circle,secondary,1
+100,GH-6 Circle,secondary,1
+101,Gh-7 Circle,primary,1
+102,GH Road,secondary,18
+103,Gheekanta Road,primary,4
+104,Godrej Garden city Road,secondary,7
+105,Gopi nala,primary,1
+106,Gopinala Road,primary,3
+107,Gota-Chokdi Flyover,trunk,6
+108,Gota Road Underpass,secondary,22
+109,Gotri Road,primary,12
+110,Gozariya circle,trunk,1
+111,Gulbai Tekra Road,secondary,4
+112,Guruji Flyover,secondary,6
+113,H8A,primary,2
+114,Happy Street,secondary,2
+115,Harinagar Flyover,primary,10
+116,Hatkeshwar Khokhra Flyover,primary,6
+117,Hedri chock road,secondary,1
+118,Himmatnagar Bypass,primary,12
+119,IIM Overbridge,secondary,10
+120,Income Tax Underpass,primary,16
+121,Indira Bridge,primary,2
+122,Infocity Flyover,trunk,10
+123,Isanpur Flyover,primary,6
+124,ISKCON Flyover,trunk,7
+125,ITI Road,secondary,1
+126,Jagatpur Railway Flyover,secondary,12
+127,Jarod Savali Road,primary,12
+128,Jashoda Nagar Flyover,primary,4
+129,Jashoda Nagar Railway Bridge,primary,2
+130,Jawaharlal Nehru Road,primary,8
+131,Judges Bunglow Cross Roads,secondary,1
+132,Judges Bunglow Road,secondary,9
+133,Ka Road,primary,6
+134,Kadi Underpass,primary,10
+135,Kadi Bypass Underpass,secondary,5
+136,Kadi-Chhatral Kalol road SH-133,primary,23
+137,Kadipur-Ambareli Rd,secondary,1
+138,Kadipur Village,secondary,1
+139,Kalupur Overbridge,primary,2
+140,Kankaria Road,secondary,2
+141,Kasturba Gandhi Road,primary,9
+142,Kavi Nanalal Marg,secondary,2
+143,Kavi Shri Umashankar Joshi Bridge,primary,1
+144,KH Road,secondary,12
+145,Khed-Tasiya Road,secondary,3
+146,Kheda Bypass,trunk,10
+147,Khokhra Junction,primary,1
+148,Khokhra Road,primary,11
+149,Koba Circle,primary,1
+150,Koba - Gandhinagar Highway,primary,5
+151,Kubernagar Road,secondary,2
+152,lal bahadur shashtri road,secondary,2
+153,Lal Bahadur Shastri Marg,secondary,3
+154,Lal Bahadur Shastri Road,secondary,4
+155,Lala Lajpat Rai Marg,primary,4
+156,Law Garden Circle,secondary,1
+157,Law Garden Road,secondary,1
+158,Law Garden Tap Circle,secondary,1
+159,Maharana Pratap Flyover,secondary,6
+160,Maharana Pratap Circle,primary,1
+161,Manav ashram circle,trunk,1
+162,Manav Ashram link road,trunk,1
+163,Mansa - Gandhinagar Highway,primary,2
+164,Mansa-Gandhinagar road,primary,4
+165,Mansa Road,primary,11
+166,Manubhai Parmar Overbridge,primary,5
+167,Mazhum Canal,primary,1
+168,Mehsana Bypass Road,primary,46
+169,Mehsana-Himatnagar Vijapur road,primary,40
+170,Memco Flyover,secondary,6
+171,Mithakhali Six Roads Circle / Cross Roads,secondary,1
+172,Modhera Chowkdi,primary,1
+173,modhera road,primary,15
+174,Motera- chandkheda road,primary,3
+175,Motipura Circle,trunk,1
+176,Mumatpura Flyover,trunk,6
+177,Mumbai - Vadodara Expressway,motorway,102
+178,Nadiad Ring Road,trunk,14
+179,Nana Kumbhnath Road,secondary,1
+180,Nandasan- Kadi Sanand road SH-189,primary,8
+181,Naroda-Dehgam Road,primary,1
+182,Naroda Patia Circle,primary,1
+183,Naroda Road,primary,3
+184,Naroda Under-Bridge,secondary,1
+185,Narol Flyover,primary,6
+186,Narol Circle,primary,1
+187,Narol-Sarkhej Road,primary,4
+188,Natubhai Circle,primary,1
+189,Nava Naroda Road,primary,1
+190,Navnitlal Ranchodlal Marg,secondary,1
+191,Navrang Circle,primary,1
+192,Neeti Marg,secondary,1
+193,Nehru Bridge,secondary,6
+194,Nehrunagar Circle,primary,1
+195,Netaji Subhash Chandra Road,primary,23
+196,New C.G. Road,secondary,3
+197,New Ranip Flyover,secondary,6
+198,New Sama Road,secondary,9
+199,NH147,trunk,39
+200,NH148M,trunk,4
+201,NH168G,trunk,33
+202,NH47,trunk,275
+203,NH47;51,trunk,1
+204,NH47;NE8,trunk,1
+205,NH47;NH751;SH4,trunk,1
+206,NH47;SH142,trunk,1
+207,NH48,trunk,281
+208,NH48;64,trunk,40
+209,NH48;NH47;SH3,trunk,1
+210,NH48;NH64,trunk,106
+211,NH51,trunk,11
+212,NH51;147A,trunk,24
+213,NH64,trunk,32
+214,NH64;NH148M,trunk,3
+215,NH68,trunk,73
+216,NH751,trunk,65
+217,NH751D,trunk,220
+218,NH751DD,trunk,11
+219,NH8,primary,23
+220,NH848K,trunk,88
+221,NH8A,primary,4
+222,NH947,trunk,77
+223,NH947;SH17,trunk,2
+224,NH947;SH7;SH19,trunk,1
+225,Nikol-Naroda Road,secondary,9
+226,Odhav Ring Road Flyover,trunk,6
+227,Odhav Road,primary,13
+228,Ognaj Ringroad Underpass,motorway,3
+229,Pakwan Flyover,trunk,6
+230,pALAVASNA,primary,1
+231,Paldi Underpass,secondary,6
+232,Panchot Circle,trunk,5
+233,Panchvati Road,secondary,2
+234,Pandya Flyover,primary,6
+235,Panjarapole Cross Roads,primary,1
+236,Para Dhobi ghat Road,secondary,1
+237,Para Road,secondary,6
+238,Parimal Underpass,primary,10
+239,Parimal Cross Roads,primary,1
+240,Pij Road,primary,5
+241,Pramukh Swami Maharaj Flyover,primary,6
+242,Pujya Ravishankar Maharaj Flyover,primary,6
+243,Puna Flyover,trunk,8
+244,Race Course Road,primary,6
+245,Radhanpur Cross Roads Circle,trunk,5
+246,Radhanpur-Mehsana SH-68 Extension,trunk,3
+247,Radhanpur-Mehsana sh-68ext,trunk,5
+248,Rajpath Marg,secondary,8
+249,Rajpur Gomtipur Road,secondary,2
+250,Rakhial Road,primary,9
+251,Rakhiyal Road,primary,3
+252,Rakhiyal Road SH-68,primary,5
+253,Raksha Shakti Flyover,primary,8
+254,Ramosna Road,trunk,4
+255,Ramosna under pass road,secondary,3
+256,Ramrajya Flyover,primary,6
+257,Rana Pratap Marg,secondary,3
+258,Ranoli Flyover,primary,6
+259,Ranpur - Dhandhuka Road,primary,1
+260,Ravishankar Maharaj Road,secondary,4
+261,RC Dutt Road,secondary,2
+262,Refinery Road,primary,6
+263,Reliance Circle,secondary,1
+264,Relief Road,secondary,6
+265,Rishi Dadhichi Bridge,secondary,2
+266,RiverFront Road,secondary,4
+267,Road 7,primary,8
+268,RTO Circle,primary,1
+269,Rustom Cama Marg,secondary,5
+270,S P Ring Road Underpass,trunk,2
+271,Sabarmati River front Road,secondary,4
+272,Sabarmati Riverfront approach road,secondary,1
+273,Sabarmati Riverfront Road,secondary,6
+274,Sahajanand College Cross Roads,primary,1
+275,Sakrda-Bhadrva road,secondary,1
+276,sama-savli road,primary,4
+277,Samartheshwar Mahadev Road,secondary,2
+278,Sanad-Viram gam Sachana hwy,trunk,2
+279,Sanand Bypass,trunk,5
+280,Sanand Chokdi Flyover,trunk,7
+281,Sanand Cross Roads,primary,1
+282,Sanand-Viramgam Highway,trunk,4
+283,Sander Rd,secondary,1
+284,Sarangpur Flyover,primary,4
+285,Sardar Bridge,primary,2
+286,Sardar Patel Underpass,primary,2
+287,Sardar Patel Crossroads,primary,1
+288,Sardar Patel Ring Road Flyover,trunk,179
+289,Sargam Marg,secondary,15
+290,Sarkhej-Gandhinagar Highway,trunk,17
+291,Satellite Road,secondary,8
+292,Satguru Swami Teoonramji Maharaj Flyover,primary,8
+293,Satya Marg,secondary,2
+294,Science City Flyover,trunk,4
+295,science city road,secondary,3
+296,Sevasi Sindhrot Road,primary,1
+297,SG Highway,trunk,9
+298,SH__,primary,56
+299,SH 135,primary,12
+300,SH 150,primary,21
+301,SH-41/A,primary,1
+302,SH 60,primary,6
+303,SH1,primary,39
+304,SH1;20,primary,1
+305,SH1;SH20,primary,6
+306,SH10,primary,29
+307,SH10;SH56,primary,5
+308,SH11,primary,21
+309,SH12,primary,48
+310,SH12;SH60,primary,19
+311,SH130,primary,38
+312,SH133,primary,34
+313,SH133;SH189,primary,2
+314,SH134,primary,6
+315,SH135,primary,57
+316,SH135;189,primary,2
+317,SH136,primary,17
+318,SH138,primary,30
+319,SH138;SH217,primary,2
+320,SH139,primary,48
+321,SH140,primary,41
+322,SH140;144,primary,3
+323,SH141,primary,42
+324,SH141;SH151,primary,1
+325,SH142,primary,27
+326,SH142;144,primary,4
+327,SH143,primary,25
+328,SH144,primary,37
+329,SH145,primary,19
+330,Sh146,primary,1
+331,SH149,primary,21
+332,SH150,primary,39
+333,SH150;SH188,primary,3
+334,SH151,primary,6
+335,SH151;188,primary,3
+336,SH151;SH188,primary,3
+337,SH153,primary,5
+338,SH158,primary,5
+339,SH16,primary,44
+340,SH16;SH140,primary,16
+341,SH16;SH140;SH149,primary,1
+342,SH16;SH149,primary,13
+343,SH17,primary,44
+344,SH17;SH136,primary,9
+345,SH18,primary,30
+346,SH188,primary,80
+347,SH189,primary,21
+348,SH19,primary,35
+349,SH19;SH18,primary,1
+350,SH191,primary,9
+351,SH192,primary,7
+352,SH2,primary,24
+353,SH20,primary,16
+354,SH213,primary,4
+355,SH215,primary,3
+356,SH216,primary,23
+357,SH217,primary,22
+358,SH218,primary,6
+359,SH219,primary,1
+360,SH221,primary,3
+361,SH222,primary,1
+362,SH237,primary,6
+363,SH238,primary,9
+364,SH3,primary,48
+365,SH36,primary,1
+366,SH38,primary,9
+367,SH4,primary,11
+368,SH40,primary,2
+369,SH41,primary,53
+370,SH41;SH55,primary,8
+371,SH5,primary,4
+372,SH5;SH145,primary,2
+373,SH55,primary,18
+374,SH55;SH130,primary,3
+375,SH56,primary,3
+376,SH56A,primary,1
+377,SH57,primary,10
+378,SH57;59,primary,9
+379,SH59,primary,21
+380,SH59;SH188,primary,3
+381,SH6,primary,11
+382,SH6;SH89,primary,8
+383,SH60,primary,105
+384,SH60;SH139,primary,8
+385,SH60;SH150;SH188,primary,2
+386,SH60;SH188,primary,2
+387,SH60;SH75,primary,3
+388,SH63,primary,27
+389,SH63;SH150,primary,1
+390,SH68,primary,38
+391,SH69,primary,21
+392,SH7,primary,68
+393,SH7;SH19,primary,11
+394,SH71,primary,52
+395,SH71;SH218,primary,5
+396,SH74,primary,21
+397,SH74;144,primary,2
+398,SH75,primary,33
+399,SH8,trunk,66
+400,SH83,primary,73
+401,SH86,primary,6
+402,SH89,primary,50
+403,SH9,primary,1
+404,Shah Alam Road,secondary,3
+405,Shahibaug Flyover,secondary,6
+406,SHAMALBHAI LALLUBHAI PATEL ROAD,secondary,2
+407,Shantaben Shankarbhai Patel Road,secondary,1
+408,Shantipura Flyover,trunk,6
+409,Shantipura circle,trunk,3
+410,Shivranjani Flyover,primary,6
+411,Shreyas Under Pass,primary,7
+412,Shri Khandubhai Desai Marg,secondary,4
+413,Shyamprasad Mukharji Flyover,primary,6
+414,Sindhu Bhavan Road,secondary,6
+415,Sola Overbridge,trunk,8
+416,Sola Road,secondary,17
+417,Somnath Chowk,primary,1
+418,Soni Ni Chawl Flyover,primary,6
+419,ST Road,secondary,2
+420,State Highway 9,primary,17
+421,Station Road,primary,15
+422,Subhash Bridge Circle,primary,1
+423,Sukharam Nagar Road,secondary,2
+424,Sundersingh Bhandari Flyover,secondary,6
+425,Sunrise park street,secondary,1
+426,Surdhara Circle,secondary,1
+427,Surendra Mangaldas Road,secondary,14
+428,Swagat Circle,primary,1
+429,Swami Vivekananda Bridge,secondary,4
+430,Swami Vivekananda Road,primary,6
+431,Thakkarbapa Nagar Flyover,secondary,6
+432,Thaltej Underpass,trunk,18
+433,Thaltej Cross Roads,primary,3
+434,Thaltej Road,secondary,13
+435,Thaltej-Shilaj Rail Overbridge,secondary,6
+436,Ujala Flyover,primary,4
+437,University Road,primary,1
+438,Unnamed Major Road 1009196541,secondary,1
+439,Unnamed Major Road 1009196542,secondary,1
+440,Unnamed Major Road 1009196543,secondary,1
+441,Unnamed Major Road 1009196544,secondary,1
+442,Unnamed Major Road 1009196545,secondary,1
+443,Unnamed Major Road 1009196546,secondary,1
+444,Unnamed Major Road 1009196573,secondary,1
+445,Unnamed Major Road 1029658859,primary,1
+446,Unnamed Major Road 1031030932,primary,1
+447,Unnamed Major Road 1031030938,primary,1
+448,Unnamed Major Road 1038663779,secondary,1
+449,Unnamed Major Road 1038663780,secondary,1
+450,Unnamed Major Road 1042195509,primary,1
+451,Unnamed Major Road 1042195510,secondary,1
+452,Unnamed Major Road 1047012804,secondary,1
+453,Unnamed Major Road 1050168416,primary,1
+454,Unnamed Major Road 1055134022,secondary,1
+455,Unnamed Major Road 1057129501,secondary,1
+456,Unnamed Major Road 1059649139,secondary,1
+457,Unnamed Major Road 1064106548,secondary,1
+458,Unnamed Major Road 1064106549,secondary,1
+459,Unnamed Major Road 1064106550,secondary,1
+460,Unnamed Major Road 1069815570,secondary,1
+461,Unnamed Major Road 1070989758,secondary,1
+462,Unnamed Major Road 1070989759,secondary,1
+463,Unnamed Major Road 1070989760,secondary,1
+464,Unnamed Major Road 1076090511,secondary,1
+465,Unnamed Major Road 1076244534,secondary,1
+466,Unnamed Major Road 1076838972,primary,1
+467,Unnamed Major Road 1078117871,primary,1
+468,Unnamed Major Road 1079215604,primary,1
+469,Unnamed Major Road 1079215606,secondary,1
+470,Unnamed Major Road 1079215607,secondary,1
+471,Unnamed Major Road 1079215608,secondary,1
+472,Unnamed Major Road 1079215609,secondary,1
+473,Unnamed Major Road 1079223164,primary,1
+474,Unnamed Major Road 1079223165,primary,1
+475,Unnamed Major Road 1081045525,secondary,1
+476,Unnamed Major Road 1081721286,secondary,1
+477,Unnamed Major Road 1082629527,primary,1
+478,Unnamed Major Road 1082629528,primary,1
+479,Unnamed Major Road 1082629530,primary,1
+480,Unnamed Major Road 1082629531,primary,1
+481,Unnamed Major Road 1082629533,primary,1
+482,Unnamed Major Road 1083426529,trunk,1
+483,Unnamed Major Road 1083985556,secondary,1
+484,Unnamed Major Road 1083985561,secondary,1
+485,Unnamed Major Road 1083987822,primary,1
+486,Unnamed Major Road 1083987976,secondary,1
+487,Unnamed Major Road 1083987977,secondary,1
+488,Unnamed Major Road 1083987978,secondary,1
+489,Unnamed Major Road 1087261303,secondary,1
+490,Unnamed Major Road 1090737438,secondary,1
+491,Unnamed Major Road 1090737439,secondary,1
+492,Unnamed Major Road 1090737440,secondary,1
+493,Unnamed Major Road 1090737443,secondary,1
+494,Unnamed Major Road 1090737445,secondary,1
+495,Unnamed Major Road 1093514168,primary,1
+496,Unnamed Major Road 1093514169,primary,1
+497,Unnamed Major Road 1096372786,primary,1
+498,Unnamed Major Road 1102267176,trunk,1
+499,Unnamed Major Road 1102355415,trunk,1
+500,Unnamed Major Road 1103367046,secondary,1
+501,Unnamed Major Road 1103367047,secondary,1
+502,Unnamed Major Road 1106757496,secondary,1
+503,Unnamed Major Road 1106757497,secondary,1
+504,Unnamed Major Road 1113261090,secondary,1
+505,Unnamed Major Road 1119771398,secondary,1
+506,Unnamed Major Road 1122234535,secondary,1
+507,Unnamed Major Road 1122234536,secondary,1
+508,Unnamed Major Road 1123327664,secondary,1
+509,Unnamed Major Road 1126708850,primary,1
+510,Unnamed Major Road 1126708851,primary,1
+511,Unnamed Major Road 1126835432,trunk,1
+512,Unnamed Major Road 1131105013,secondary,1
+513,Unnamed Major Road 1134768530,trunk,1
+514,Unnamed Major Road 1134831884,primary,1
+515,Unnamed Major Road 1134831885,primary,1
+516,Unnamed Major Road 1138298358,secondary,1
+517,Unnamed Major Road 1141926433,primary,1
+518,Unnamed Major Road 116801090,secondary,1
+519,Unnamed Major Road 116801251,primary,1
+520,Unnamed Major Road 116806333,secondary,1
+521,Unnamed Major Road 116806342,secondary,1
+522,Unnamed Major Road 116806348,secondary,1
+523,Unnamed Major Road 116806350,secondary,1
+524,Unnamed Major Road 116807427,secondary,1
+525,Unnamed Major Road 116807449,secondary,1
+526,Unnamed Major Road 1178012723,secondary,1
+527,Unnamed Major Road 1188566890,secondary,1
+528,Unnamed Major Road 1189998488,secondary,1
+529,Unnamed Major Road 1189998489,secondary,1
+530,Unnamed Major Road 1192377270,secondary,1
+531,Unnamed Major Road 1193957716,primary,1
+532,Unnamed Major Road 1194191567,secondary,1
+533,Unnamed Major Road 1194201026,secondary,1
+534,Unnamed Major Road 1194201027,secondary,1
+535,Unnamed Major Road 1195445837,primary,1
+536,Unnamed Major Road 1195531360,secondary,1
+537,Unnamed Major Road 1195588785,secondary,1
+538,Unnamed Major Road 1196019792,secondary,1
+539,Unnamed Major Road 1197492582,primary,1
+540,Unnamed Major Road 1200779818,primary,1
+541,Unnamed Major Road 1200779825,secondary,1
+542,Unnamed Major Road 1201098227,secondary,1
+543,Unnamed Major Road 1201249018,primary,1
+544,Unnamed Major Road 1201354441,secondary,1
+545,Unnamed Major Road 1201388432,secondary,1
+546,Unnamed Major Road 1201388434,secondary,1
+547,Unnamed Major Road 1201429821,primary,1
+548,Unnamed Major Road 1201431178,secondary,1
+549,Unnamed Major Road 1201442870,primary,1
+550,Unnamed Major Road 1201442871,primary,1
+551,Unnamed Major Road 1201442872,primary,1
+552,Unnamed Major Road 1201442876,primary,1
+553,Unnamed Major Road 1201442877,primary,1
+554,Unnamed Major Road 1201647792,secondary,1
+555,Unnamed Major Road 1203405214,secondary,1
+556,Unnamed Major Road 1203410261,primary,1
+557,Unnamed Major Road 1203410263,primary,1
+558,Unnamed Major Road 120383213,secondary,1
+559,Unnamed Major Road 120383219,secondary,1
+560,Unnamed Major Road 120383222,secondary,1
+561,Unnamed Major Road 120383229,secondary,1
+562,Unnamed Major Road 120383230,secondary,1
+563,Unnamed Major Road 120383232,secondary,1
+564,Unnamed Major Road 120383249,secondary,1
+565,Unnamed Major Road 1204808489,primary,1
+566,Unnamed Major Road 1204808490,primary,1
+567,Unnamed Major Road 1204808491,primary,1
+568,Unnamed Major Road 1204808493,primary,1
+569,Unnamed Major Road 1206103752,primary,1
+570,Unnamed Major Road 1206103753,primary,1
+571,Unnamed Major Road 1207672658,primary,1
+572,Unnamed Major Road 1207697095,secondary,1
+573,Unnamed Major Road 1209426554,secondary,1
+574,Unnamed Major Road 1209655389,primary,1
+575,Unnamed Major Road 1209655390,primary,1
+576,Unnamed Major Road 1209655393,primary,1
+577,Unnamed Major Road 1209698092,primary,1
+578,Unnamed Major Road 121173524,secondary,1
+579,Unnamed Major Road 121173525,secondary,1
+580,Unnamed Major Road 121173529,secondary,1
+581,Unnamed Major Road 121173533,secondary,1
+582,Unnamed Major Road 121173536,secondary,1
+583,Unnamed Major Road 1213016271,trunk,1
+584,Unnamed Major Road 1213016272,trunk,1
+585,Unnamed Major Road 1213016273,trunk,1
+586,Unnamed Major Road 1213551718,secondary,1
+587,Unnamed Major Road 1213726297,secondary,1
+588,Unnamed Major Road 1213726298,secondary,1
+589,Unnamed Major Road 1213726299,secondary,1
+590,Unnamed Major Road 1213726300,secondary,1
+591,Unnamed Major Road 1213726302,secondary,1
+592,Unnamed Major Road 1213726306,secondary,1
+593,Unnamed Major Road 1214280260,secondary,1
+594,Unnamed Major Road 1214280262,secondary,1
+595,Unnamed Major Road 1214280263,secondary,1
+596,Unnamed Major Road 1214280576,secondary,1
+597,Unnamed Major Road 1214282435,secondary,1
+598,Unnamed Major Road 1214451164,primary,1
+599,Unnamed Major Road 1215262055,secondary,1
+600,Unnamed Major Road 1215295763,secondary,1
+601,Unnamed Major Road 1215295764,secondary,1
+602,Unnamed Major Road 1215935731,primary,1
+603,Unnamed Major Road 1215936052,primary,1
+604,Unnamed Major Road 1216160767,secondary,1
+605,Unnamed Major Road 1216160768,secondary,1
+606,Unnamed Major Road 1216160788,secondary,1
+607,Unnamed Major Road 1216165141,secondary,1
+608,Unnamed Major Road 1216165153,secondary,1
+609,Unnamed Major Road 1216166214,secondary,1
+610,Unnamed Major Road 1216166215,secondary,1
+611,Unnamed Major Road 1216166230,primary,1
+612,Unnamed Major Road 1221961567,trunk,1
+613,Unnamed Major Road 1232602638,primary,1
+614,Unnamed Major Road 1244504957,secondary,1
+615,Unnamed Major Road 1244504958,secondary,1
+616,Unnamed Major Road 1244504959,secondary,1
+617,Unnamed Major Road 1244507561,secondary,1
+618,Unnamed Major Road 1244514967,primary,1
+619,Unnamed Major Road 1244514968,primary,1
+620,Unnamed Major Road 1244514970,primary,1
+621,Unnamed Major Road 1244518424,secondary,1
+622,Unnamed Major Road 1244518425,secondary,1
+623,Unnamed Major Road 1244518428,secondary,1
+624,Unnamed Major Road 1245448761,primary,1
+625,Unnamed Major Road 1245448762,primary,1
+626,Unnamed Major Road 1245448764,primary,1
+627,Unnamed Major Road 1245448768,primary,1
+628,Unnamed Major Road 1255568704,trunk,1
+629,Unnamed Major Road 1255869641,primary,1
+630,Unnamed Major Road 1255869642,primary,1
+631,Unnamed Major Road 1255891403,primary,1
+632,Unnamed Major Road 1255891405,primary,1
+633,Unnamed Major Road 1255903027,secondary,1
+634,Unnamed Major Road 1255903028,secondary,1
+635,Unnamed Major Road 1255903029,secondary,1
+636,Unnamed Major Road 1255909065,primary,1
+637,Unnamed Major Road 1255909066,primary,1
+638,Unnamed Major Road 1255909067,primary,1
+639,Unnamed Major Road 1255909068,primary,1
+640,Unnamed Major Road 1255957608,secondary,1
+641,Unnamed Major Road 1255969929,secondary,1
+642,Unnamed Major Road 1255969930,secondary,1
+643,Unnamed Major Road 1255969931,secondary,1
+644,Unnamed Major Road 1255969934,secondary,1
+645,Unnamed Major Road 1255969935,secondary,1
+646,Unnamed Major Road 1255969938,secondary,1
+647,Unnamed Major Road 1255969940,secondary,1
+648,Unnamed Major Road 1255969943,secondary,1
+649,Unnamed Major Road 1255969944,secondary,1
+650,Unnamed Major Road 1255981747,secondary,1
+651,Unnamed Major Road 1255981755,secondary,1
+652,Unnamed Major Road 1255987387,secondary,1
+653,Unnamed Major Road 1255987388,secondary,1
+654,Unnamed Major Road 1256010178,secondary,1
+655,Unnamed Major Road 1256010181,secondary,1
+656,Unnamed Major Road 1256421813,secondary,1
+657,Unnamed Major Road 1256421814,secondary,1
+658,Unnamed Major Road 1256421816,secondary,1
+659,Unnamed Major Road 1256421821,secondary,1
+660,Unnamed Major Road 1256421822,secondary,1
+661,Unnamed Major Road 1256421824,secondary,1
+662,Unnamed Major Road 1256423873,secondary,1
+663,Unnamed Major Road 1256423874,secondary,1
+664,Unnamed Major Road 1256459204,primary,1
+665,Unnamed Major Road 1256459207,primary,1
+666,Unnamed Major Road 1256459213,primary,1
+667,Unnamed Major Road 1256459215,primary,1
+668,Unnamed Major Road 1256462205,secondary,1
+669,Unnamed Major Road 1256462207,secondary,1
+670,Unnamed Major Road 1256462263,secondary,1
+671,Unnamed Major Road 1256468832,secondary,1
+672,Unnamed Major Road 1257330006,primary,1
+673,Unnamed Major Road 1257392145,secondary,1
+674,Unnamed Major Road 1257659522,primary,1
+675,Unnamed Major Road 1257687605,primary,1
+676,Unnamed Major Road 1257687912,primary,1
+677,Unnamed Major Road 1257696714,secondary,1
+678,Unnamed Major Road 1257702163,primary,1
+679,Unnamed Major Road 1257713253,secondary,1
+680,Unnamed Major Road 1257741288,primary,1
+681,Unnamed Major Road 1257759191,secondary,1
+682,Unnamed Major Road 1257764865,primary,1
+683,Unnamed Major Road 1257764867,secondary,1
+684,Unnamed Major Road 1257764868,secondary,1
+685,Unnamed Major Road 1257770807,primary,1
+686,Unnamed Major Road 1257795353,primary,1
+687,Unnamed Major Road 1257795354,primary,1
+688,Unnamed Major Road 1257795355,primary,1
+689,Unnamed Major Road 1257795356,primary,1
+690,Unnamed Major Road 1257815508,primary,1
+691,Unnamed Major Road 1258061045,primary,1
+692,Unnamed Major Road 1258061046,primary,1
+693,Unnamed Major Road 1258061047,primary,1
+694,Unnamed Major Road 1258061048,primary,1
+695,Unnamed Major Road 1258087695,primary,1
+696,Unnamed Major Road 1258087696,primary,1
+697,Unnamed Major Road 1258090154,secondary,1
+698,Unnamed Major Road 1258090155,secondary,1
+699,Unnamed Major Road 1258092306,primary,1
+700,Unnamed Major Road 1258092307,primary,1
+701,Unnamed Major Road 1258092308,primary,1
+702,Unnamed Major Road 1258092473,primary,1
+703,Unnamed Major Road 1258092474,primary,1
+704,Unnamed Major Road 1258092475,primary,1
+705,Unnamed Major Road 1258094283,secondary,1
+706,Unnamed Major Road 1258102002,secondary,1
+707,Unnamed Major Road 1258102003,secondary,1
+708,Unnamed Major Road 1258102004,secondary,1
+709,Unnamed Major Road 1258165945,primary,1
+710,Unnamed Major Road 1258165947,secondary,1
+711,Unnamed Major Road 1258165948,primary,1
+712,Unnamed Major Road 1258165952,secondary,1
+713,Unnamed Major Road 1258203560,primary,1
+714,Unnamed Major Road 1258210233,primary,1
+715,Unnamed Major Road 1258210234,secondary,1
+716,Unnamed Major Road 1258210235,secondary,1
+717,Unnamed Major Road 1258210236,primary,1
+718,Unnamed Major Road 1258217774,secondary,1
+719,Unnamed Major Road 1258221470,secondary,1
+720,Unnamed Major Road 1258221471,secondary,1
+721,Unnamed Major Road 1258468074,primary,1
+722,Unnamed Major Road 1258468075,primary,1
+723,Unnamed Major Road 1258468076,primary,1
+724,Unnamed Major Road 1258470620,secondary,1
+725,Unnamed Major Road 1258475255,primary,1
+726,Unnamed Major Road 1258480013,secondary,1
+727,Unnamed Major Road 1258563524,secondary,1
+728,Unnamed Major Road 1258563528,secondary,1
+729,Unnamed Major Road 1258563529,secondary,1
+730,Unnamed Major Road 1258563904,secondary,1
+731,Unnamed Major Road 1258567365,secondary,1
+732,Unnamed Major Road 1258578262,secondary,1
+733,Unnamed Major Road 1258578264,secondary,1
+734,Unnamed Major Road 1258578265,secondary,1
+735,Unnamed Major Road 1260459104,primary,1
+736,Unnamed Major Road 1260469674,primary,1
+737,Unnamed Major Road 1260475130,primary,1
+738,Unnamed Major Road 1260478105,primary,1
+739,Unnamed Major Road 1261427753,primary,1
+740,Unnamed Major Road 1261797407,primary,1
+741,Unnamed Major Road 1262064296,secondary,1
+742,Unnamed Major Road 1262419955,secondary,1
+743,Unnamed Major Road 1262429313,secondary,1
+744,Unnamed Major Road 1262477660,secondary,1
+745,Unnamed Major Road 1262796461,secondary,1
+746,Unnamed Major Road 1263708702,primary,1
+747,Unnamed Major Road 1264052904,secondary,1
+748,Unnamed Major Road 1264703724,secondary,1
+749,Unnamed Major Road 1264721011,secondary,1
+750,Unnamed Major Road 1265092836,primary,1
+751,Unnamed Major Road 1265092838,primary,1
+752,Unnamed Major Road 1265105783,secondary,1
+753,Unnamed Major Road 1265105785,secondary,1
+754,Unnamed Major Road 1265105786,secondary,1
+755,Unnamed Major Road 1265105788,secondary,1
+756,Unnamed Major Road 1267836094,secondary,1
+757,Unnamed Major Road 1267889092,secondary,1
+758,Unnamed Major Road 1267889100,secondary,1
+759,Unnamed Major Road 1268344530,secondary,1
+760,Unnamed Major Road 1268344542,secondary,1
+761,Unnamed Major Road 1268571480,secondary,1
+762,Unnamed Major Road 1268571482,secondary,1
+763,Unnamed Major Road 1268598734,secondary,1
+764,Unnamed Major Road 1268598735,secondary,1
+765,Unnamed Major Road 1268598736,secondary,1
+766,Unnamed Major Road 1268946694,secondary,1
+767,Unnamed Major Road 1269047023,primary,1
+768,Unnamed Major Road 1269047025,primary,1
+769,Unnamed Major Road 1269047026,primary,1
+770,Unnamed Major Road 1269047030,primary,1
+771,Unnamed Major Road 1269047032,primary,1
+772,Unnamed Major Road 1269047033,primary,1
+773,Unnamed Major Road 1269047034,primary,1
+774,Unnamed Major Road 1269047035,primary,1
+775,Unnamed Major Road 1269047036,primary,1
+776,Unnamed Major Road 1269047037,primary,1
+777,Unnamed Major Road 1269047038,primary,1
+778,Unnamed Major Road 1269047040,primary,1
+779,Unnamed Major Road 1269047041,primary,1
+780,Unnamed Major Road 1269047042,primary,1
+781,Unnamed Major Road 1269047045,primary,1
+782,Unnamed Major Road 1271681670,secondary,1
+783,Unnamed Major Road 1271681671,secondary,1
+784,Unnamed Major Road 1272661457,secondary,1
+785,Unnamed Major Road 1274307486,secondary,1
+786,Unnamed Major Road 1274307487,secondary,1
+787,Unnamed Major Road 1274307489,secondary,1
+788,Unnamed Major Road 1274308269,secondary,1
+789,Unnamed Major Road 1274308270,secondary,1
+790,Unnamed Major Road 1274370097,secondary,1
+791,Unnamed Major Road 1274370098,secondary,1
+792,Unnamed Major Road 1274448074,secondary,1
+793,Unnamed Major Road 1278465582,primary,1
+794,Unnamed Major Road 1278465583,primary,1
+795,Unnamed Major Road 1278465585,primary,1
+796,Unnamed Major Road 1282835907,primary,1
+797,Unnamed Major Road 1282835908,primary,1
+798,Unnamed Major Road 1282835909,primary,1
+799,Unnamed Major Road 1282835910,primary,1
+800,Unnamed Major Road 1282835911,primary,1
+801,Unnamed Major Road 1282835912,primary,1
+802,Unnamed Major Road 1282835913,primary,1
+803,Unnamed Major Road 1282835914,primary,1
+804,Unnamed Major Road 1282835915,primary,1
+805,Unnamed Major Road 1282835916,primary,1
+806,Unnamed Major Road 1282835917,primary,1
+807,Unnamed Major Road 1282835920,primary,1
+808,Unnamed Major Road 1282835921,primary,1
+809,Unnamed Major Road 1282835922,primary,1
+810,Unnamed Major Road 1282835923,primary,1
+811,Unnamed Major Road 1282835924,primary,1
+812,Unnamed Major Road 1282835925,primary,1
+813,Unnamed Major Road 1282835927,primary,1
+814,Unnamed Major Road 1282835928,primary,1
+815,Unnamed Major Road 1282835929,primary,1
+816,Unnamed Major Road 1282835930,primary,1
+817,Unnamed Major Road 1282835933,primary,1
+818,Unnamed Major Road 1282835934,primary,1
+819,Unnamed Major Road 1282835935,primary,1
+820,Unnamed Major Road 1282835936,primary,1
+821,Unnamed Major Road 1282835937,primary,1
+822,Unnamed Major Road 1282835939,primary,1
+823,Unnamed Major Road 1282835940,primary,1
+824,Unnamed Major Road 1282835941,primary,1
+825,Unnamed Major Road 1282835942,primary,1
+826,Unnamed Major Road 1282835943,primary,1
+827,Unnamed Major Road 1282835945,primary,1
+828,Unnamed Major Road 1282835946,primary,1
+829,Unnamed Major Road 1282835947,primary,1
+830,Unnamed Major Road 1282835948,primary,1
+831,Unnamed Major Road 1282835949,primary,1
+832,Unnamed Major Road 1282835950,primary,1
+833,Unnamed Major Road 1282835951,primary,1
+834,Unnamed Major Road 1287285893,trunk,1
+835,Unnamed Major Road 1287285895,trunk,1
+836,Unnamed Major Road 1287285896,trunk,1
+837,Unnamed Major Road 1287285897,trunk,1
+838,Unnamed Major Road 1287285899,trunk,1
+839,Unnamed Major Road 1287299182,trunk,1
+840,Unnamed Major Road 1287299183,trunk,1
+841,Unnamed Major Road 1287299186,trunk,1
+842,Unnamed Major Road 1287299187,trunk,1
+843,Unnamed Major Road 1287299189,trunk,1
+844,Unnamed Major Road 1287299191,trunk,1
+845,Unnamed Major Road 1287299193,trunk,1
+846,Unnamed Major Road 1287299195,trunk,1
+847,Unnamed Major Road 1287299197,trunk,1
+848,Unnamed Major Road 1287299199,trunk,1
+849,Unnamed Major Road 1287302094,secondary,1
+850,Unnamed Major Road 1287302095,secondary,1
+851,Unnamed Major Road 1287302096,secondary,1
+852,Unnamed Major Road 1287317046,trunk,1
+853,Unnamed Major Road 1287317047,trunk,1
+854,Unnamed Major Road 1287317050,trunk,1
+855,Unnamed Major Road 1287317052,trunk,1
+856,Unnamed Major Road 1287328657,trunk,1
+857,Unnamed Major Road 1287559385,primary,1
+858,Unnamed Major Road 1287579699,trunk,1
+859,Unnamed Major Road 1288027338,primary,1
+860,Unnamed Major Road 1288027339,primary,1
+861,Unnamed Major Road 1289057592,primary,1
+862,Unnamed Major Road 1289057593,primary,1
+863,Unnamed Major Road 1289058047,secondary,1
+864,Unnamed Major Road 1289058804,primary,1
+865,Unnamed Major Road 1289058805,primary,1
+866,Unnamed Major Road 1289058806,primary,1
+867,Unnamed Major Road 1289070433,secondary,1
+868,Unnamed Major Road 1289076548,primary,1
+869,Unnamed Major Road 1289079797,secondary,1
+870,Unnamed Major Road 1289079799,secondary,1
+871,Unnamed Major Road 1289079800,secondary,1
+872,Unnamed Major Road 1289079801,secondary,1
+873,Unnamed Major Road 1289079802,secondary,1
+874,Unnamed Major Road 1289079803,secondary,1
+875,Unnamed Major Road 1289079804,secondary,1
+876,Unnamed Major Road 1289079805,secondary,1
+877,Unnamed Major Road 1289079806,secondary,1
+878,Unnamed Major Road 1289079807,secondary,1
+879,Unnamed Major Road 1289079808,secondary,1
+880,Unnamed Major Road 1289079809,secondary,1
+881,Unnamed Major Road 1289079810,secondary,1
+882,Unnamed Major Road 1289079813,secondary,1
+883,Unnamed Major Road 1289079814,secondary,1
+884,Unnamed Major Road 1289079815,secondary,1
+885,Unnamed Major Road 1289079816,secondary,1
+886,Unnamed Major Road 1289079818,secondary,1
+887,Unnamed Major Road 1289079819,secondary,1
+888,Unnamed Major Road 1289109670,primary,1
+889,Unnamed Major Road 1289118182,secondary,1
+890,Unnamed Major Road 1289118183,secondary,1
+891,Unnamed Major Road 1289129985,primary,1
+892,Unnamed Major Road 1289129988,primary,1
+893,Unnamed Major Road 1289246419,trunk,1
+894,Unnamed Major Road 1289246420,primary,1
+895,Unnamed Major Road 1289246421,primary,1
+896,Unnamed Major Road 1289246423,primary,1
+897,Unnamed Major Road 1289364497,primary,1
+898,Unnamed Major Road 1289364498,primary,1
+899,Unnamed Major Road 1289364499,primary,1
+900,Unnamed Major Road 1289364500,primary,1
+901,Unnamed Major Road 1289364501,primary,1
+902,Unnamed Major Road 1289364502,primary,1
+903,Unnamed Major Road 1289364503,primary,1
+904,Unnamed Major Road 1289610828,primary,1
+905,Unnamed Major Road 1289836727,primary,1
+906,Unnamed Major Road 1290167243,trunk,1
+907,Unnamed Major Road 1290167250,trunk,1
+908,Unnamed Major Road 1290167251,trunk,1
+909,Unnamed Major Road 1290167252,trunk,1
+910,Unnamed Major Road 1290167253,trunk,1
+911,Unnamed Major Road 1290167254,trunk,1
+912,Unnamed Major Road 1290167255,trunk,1
+913,Unnamed Major Road 1290167256,trunk,1
+914,Unnamed Major Road 1291208007,primary,1
+915,Unnamed Major Road 1291208551,primary,1
+916,Unnamed Major Road 1291208554,primary,1
+917,Unnamed Major Road 1291211227,primary,1
+918,Unnamed Major Road 1291211228,primary,1
+919,Unnamed Major Road 1291211229,primary,1
+920,Unnamed Major Road 1291212613,primary,1
+921,Unnamed Major Road 1291213761,primary,1
+922,Unnamed Major Road 1291215366,secondary,1
+923,Unnamed Major Road 1291215367,secondary,1
+924,Unnamed Major Road 1291215368,secondary,1
+925,Unnamed Major Road 1291217559,primary,1
+926,Unnamed Major Road 1291217560,primary,1
+927,Unnamed Major Road 1291217563,primary,1
+928,Unnamed Major Road 1291222142,secondary,1
+929,Unnamed Major Road 1291223078,secondary,1
+930,Unnamed Major Road 1291223079,primary,1
+931,Unnamed Major Road 1291224112,secondary,1
+932,Unnamed Major Road 1291224114,secondary,1
+933,Unnamed Major Road 1291234276,secondary,1
+934,Unnamed Major Road 1291234277,secondary,1
+935,Unnamed Major Road 1291236055,secondary,1
+936,Unnamed Major Road 1291236056,secondary,1
+937,Unnamed Major Road 1291237163,secondary,1
+938,Unnamed Major Road 1291237164,secondary,1
+939,Unnamed Major Road 1291237165,secondary,1
+940,Unnamed Major Road 1291237166,secondary,1
+941,Unnamed Major Road 1291237167,primary,1
+942,Unnamed Major Road 1291243045,primary,1
+943,Unnamed Major Road 1291244004,secondary,1
+944,Unnamed Major Road 1291244005,secondary,1
+945,Unnamed Major Road 1291244006,secondary,1
+946,Unnamed Major Road 1291244007,secondary,1
+947,Unnamed Major Road 1291246700,secondary,1
+948,Unnamed Major Road 1291246701,secondary,1
+949,Unnamed Major Road 1291246702,secondary,1
+950,Unnamed Major Road 1291246886,primary,1
+951,Unnamed Major Road 1291247168,secondary,1
+952,Unnamed Major Road 1291247169,secondary,1
+953,Unnamed Major Road 1291247546,secondary,1
+954,Unnamed Major Road 1291247547,secondary,1
+955,Unnamed Major Road 1291247548,secondary,1
+956,Unnamed Major Road 1291249842,secondary,1
+957,Unnamed Major Road 1291250809,secondary,1
+958,Unnamed Major Road 1291250810,secondary,1
+959,Unnamed Major Road 1291253338,secondary,1
+960,Unnamed Major Road 1291254591,secondary,1
+961,Unnamed Major Road 1291254592,secondary,1
+962,Unnamed Major Road 1291256854,primary,1
+963,Unnamed Major Road 1291257533,primary,1
+964,Unnamed Major Road 1291281335,secondary,1
+965,Unnamed Major Road 1291281336,secondary,1
+966,Unnamed Major Road 1291281337,secondary,1
+967,Unnamed Major Road 1291284857,secondary,1
+968,Unnamed Major Road 1291284858,secondary,1
+969,Unnamed Major Road 1291284859,secondary,1
+970,Unnamed Major Road 1291284860,secondary,1
+971,Unnamed Major Road 1291284861,secondary,1
+972,Unnamed Major Road 1291284863,secondary,1
+973,Unnamed Major Road 1291285830,primary,1
+974,Unnamed Major Road 1291288893,primary,1
+975,Unnamed Major Road 1291291653,secondary,1
+976,Unnamed Major Road 1291291654,secondary,1
+977,Unnamed Major Road 1291292626,primary,1
+978,Unnamed Major Road 1291332235,secondary,1
+979,Unnamed Major Road 1291332241,secondary,1
+980,Unnamed Major Road 1291332242,secondary,1
+981,Unnamed Major Road 1291332244,secondary,1
+982,Unnamed Major Road 1291337241,secondary,1
+983,Unnamed Major Road 1291636021,primary,1
+984,Unnamed Major Road 1291638132,primary,1
+985,Unnamed Major Road 1291640703,primary,1
+986,Unnamed Major Road 1291641721,primary,1
+987,Unnamed Major Road 1291641723,primary,1
+988,Unnamed Major Road 1291641724,primary,1
+989,Unnamed Major Road 1291641800,secondary,1
+990,Unnamed Major Road 1291641801,secondary,1
+991,Unnamed Major Road 1291641953,primary,1
+992,Unnamed Major Road 1291641956,primary,1
+993,Unnamed Major Road 1291642045,secondary,1
+994,Unnamed Major Road 1291642046,secondary,1
+995,Unnamed Major Road 1291642580,primary,1
+996,Unnamed Major Road 1291643662,primary,1
+997,Unnamed Major Road 1291643665,primary,1
+998,Unnamed Major Road 1291643696,primary,1
+999,Unnamed Major Road 1291648585,primary,1
+1000,Unnamed Major Road 1291656315,primary,1
+1001,Unnamed Major Road 1291662958,primary,1
+1002,Unnamed Major Road 1291663055,primary,1
+1003,Unnamed Major Road 1291663948,primary,1
+1004,Unnamed Major Road 1291663961,primary,1
+1005,Unnamed Major Road 1291663962,primary,1
+1006,Unnamed Major Road 1291694957,primary,1
+1007,Unnamed Major Road 1291724527,secondary,1
+1008,Unnamed Major Road 1291735759,primary,1
+1009,Unnamed Major Road 1291748840,secondary,1
+1010,Unnamed Major Road 1292078862,primary,1
+1011,Unnamed Major Road 1292078863,primary,1
+1012,Unnamed Major Road 1293803788,primary,1
+1013,Unnamed Major Road 1296275068,primary,1
+1014,Unnamed Major Road 1296314706,primary,1
+1015,Unnamed Major Road 1298720270,primary,1
+1016,Unnamed Major Road 1298720273,primary,1
+1017,Unnamed Major Road 1299926538,secondary,1
+1018,Unnamed Major Road 1300475193,secondary,1
+1019,Unnamed Major Road 1300475194,secondary,1
+1020,Unnamed Major Road 1304818758,secondary,1
+1021,Unnamed Major Road 1304818762,secondary,1
+1022,Unnamed Major Road 1304821342,secondary,1
+1023,Unnamed Major Road 1304821343,secondary,1
+1024,Unnamed Major Road 1305243217,secondary,1
+1025,Unnamed Major Road 1305383191,secondary,1
+1026,Unnamed Major Road 1305383192,secondary,1
+1027,Unnamed Major Road 1305902697,primary,1
+1028,Unnamed Major Road 1305902698,primary,1
+1029,Unnamed Major Road 1305902699,primary,1
+1030,Unnamed Major Road 1307443858,secondary,1
+1031,Unnamed Major Road 1307443859,secondary,1
+1032,Unnamed Major Road 1307465476,primary,1
+1033,Unnamed Major Road 1307488044,secondary,1
+1034,Unnamed Major Road 1307488045,secondary,1
+1035,Unnamed Major Road 1310060563,secondary,1
+1036,Unnamed Major Road 1311329657,secondary,1
+1037,Unnamed Major Road 1311329658,secondary,1
+1038,Unnamed Major Road 1314825716,secondary,1
+1039,Unnamed Major Road 1314839376,secondary,1
+1040,Unnamed Major Road 1314839377,secondary,1
+1041,Unnamed Major Road 1315266389,primary,1
+1042,Unnamed Major Road 1315268806,secondary,1
+1043,Unnamed Major Road 1315268807,secondary,1
+1044,Unnamed Major Road 1315272471,secondary,1
+1045,Unnamed Major Road 1315419080,primary,1
+1046,Unnamed Major Road 1315419081,primary,1
+1047,Unnamed Major Road 1316314677,primary,1
+1048,Unnamed Major Road 1316314679,primary,1
+1049,Unnamed Major Road 1316314680,primary,1
+1050,Unnamed Major Road 1317851270,secondary,1
+1051,Unnamed Major Road 1317851271,secondary,1
+1052,Unnamed Major Road 1319774859,primary,1
+1053,Unnamed Major Road 132535428,primary,1
+1054,Unnamed Major Road 1327492456,secondary,1
+1055,Unnamed Major Road 1327774880,secondary,1
+1056,Unnamed Major Road 134434425,secondary,1
+1057,Unnamed Major Road 134454558,primary,1
+1058,Unnamed Major Road 134454563,primary,1
+1059,Unnamed Major Road 134454567,primary,1
+1060,Unnamed Major Road 134454572,primary,1
+1061,Unnamed Major Road 134454574,primary,1
+1062,Unnamed Major Road 134454576,primary,1
+1063,Unnamed Major Road 134454582,primary,1
+1064,Unnamed Major Road 134810800,secondary,1
+1065,Unnamed Major Road 1348867990,primary,1
+1066,Unnamed Major Road 1348867992,primary,1
+1067,Unnamed Major Road 1349887977,secondary,1
+1068,Unnamed Major Road 1352790788,secondary,1
+1069,Unnamed Major Road 1352794753,primary,1
+1070,Unnamed Major Road 1352794754,primary,1
+1071,Unnamed Major Road 1352937303,primary,1
+1072,Unnamed Major Road 1352938868,primary,1
+1073,Unnamed Major Road 1353365432,primary,1
+1074,Unnamed Major Road 1356349345,primary,1
+1075,Unnamed Major Road 1356349346,primary,1
+1076,Unnamed Major Road 1356349347,primary,1
+1077,Unnamed Major Road 1356349348,primary,1
+1078,Unnamed Major Road 1360502121,secondary,1
+1079,Unnamed Major Road 1360502123,secondary,1
+1080,Unnamed Major Road 1360502124,secondary,1
+1081,Unnamed Major Road 1360502125,secondary,1
+1082,Unnamed Major Road 1361430150,secondary,1
+1083,Unnamed Major Road 1361430151,secondary,1
+1084,Unnamed Major Road 1361430152,secondary,1
+1085,Unnamed Major Road 1361628366,primary,1
+1086,Unnamed Major Road 136385692,secondary,1
+1087,Unnamed Major Road 1364675459,primary,1
+1088,Unnamed Major Road 1364675460,primary,1
+1089,Unnamed Major Road 1364675462,primary,1
+1090,Unnamed Major Road 1365890967,secondary,1
+1091,Unnamed Major Road 1365890968,secondary,1
+1092,Unnamed Major Road 1374411337,secondary,1
+1093,Unnamed Major Road 1374411338,secondary,1
+1094,Unnamed Major Road 1376905778,secondary,1
+1095,Unnamed Major Road 1378877956,secondary,1
+1096,Unnamed Major Road 1378877957,secondary,1
+1097,Unnamed Major Road 1378877958,secondary,1
+1098,Unnamed Major Road 1378877959,secondary,1
+1099,Unnamed Major Road 1387190179,primary,1
+1100,Unnamed Major Road 1387190180,primary,1
+1101,Unnamed Major Road 138972065,secondary,1
+1102,Unnamed Major Road 138972075,secondary,1
+1103,Unnamed Major Road 1391514184,primary,1
+1104,Unnamed Major Road 1391514185,primary,1
+1105,Unnamed Major Road 1393004681,secondary,1
+1106,Unnamed Major Road 1393004682,secondary,1
+1107,Unnamed Major Road 1393076352,secondary,1
+1108,Unnamed Major Road 1393076353,secondary,1
+1109,Unnamed Major Road 1393076358,secondary,1
+1110,Unnamed Major Road 1393254462,secondary,1
+1111,Unnamed Major Road 1393446348,secondary,1
+1112,Unnamed Major Road 1394136962,secondary,1
+1113,Unnamed Major Road 1394235480,secondary,1
+1114,Unnamed Major Road 1394235481,secondary,1
+1115,Unnamed Major Road 1394983376,secondary,1
+1116,Unnamed Major Road 1394983377,secondary,1
+1117,Unnamed Major Road 1394983379,secondary,1
+1118,Unnamed Major Road 1396141252,secondary,1
+1119,Unnamed Major Road 1396141253,secondary,1
+1120,Unnamed Major Road 1396533371,trunk,1
+1121,Unnamed Major Road 141321616,secondary,1
+1122,Unnamed Major Road 1417384243,secondary,1
+1123,Unnamed Major Road 1417384244,secondary,1
+1124,Unnamed Major Road 1417422413,secondary,1
+1125,Unnamed Major Road 1417422414,secondary,1
+1126,Unnamed Major Road 1417423591,secondary,1
+1127,Unnamed Major Road 1417423592,secondary,1
+1128,Unnamed Major Road 1418123861,secondary,1
+1129,Unnamed Major Road 1418123862,secondary,1
+1130,Unnamed Major Road 1418123863,secondary,1
+1131,Unnamed Major Road 1435226454,secondary,1
+1132,Unnamed Major Road 1435311302,secondary,1
+1133,Unnamed Major Road 1435311303,secondary,1
+1134,Unnamed Major Road 1441821329,secondary,1
+1135,Unnamed Major Road 1448181745,secondary,1
+1136,Unnamed Major Road 1448181746,secondary,1
+1137,Unnamed Major Road 1448181747,secondary,1
+1138,Unnamed Major Road 1448181749,secondary,1
+1139,Unnamed Major Road 1448181750,secondary,1
+1140,Unnamed Major Road 1453299650,secondary,1
+1141,Unnamed Major Road 1453299652,secondary,1
+1142,Unnamed Major Road 1459109143,trunk,1
+1143,Unnamed Major Road 1459109144,trunk,1
+1144,Unnamed Major Road 1462508847,secondary,1
+1145,Unnamed Major Road 1462508851,secondary,1
+1146,Unnamed Major Road 1462508852,secondary,1
+1147,Unnamed Major Road 146474758,primary,1
+1148,Unnamed Major Road 146474759,primary,1
+1149,Unnamed Major Road 146474760,secondary,1
+1150,Unnamed Major Road 146484221,secondary,1
+1151,Unnamed Major Road 1472146102,primary,1
+1152,Unnamed Major Road 1472146103,primary,1
+1153,Unnamed Major Road 1472146104,primary,1
+1154,Unnamed Major Road 1472146105,primary,1
+1155,Unnamed Major Road 1473532883,primary,1
+1156,Unnamed Major Road 1473532884,primary,1
+1157,Unnamed Major Road 1473532885,primary,1
+1158,Unnamed Major Road 1473532886,primary,1
+1159,Unnamed Major Road 1479116475,secondary,1
+1160,Unnamed Major Road 1485148572,secondary,1
+1161,Unnamed Major Road 1510517999,secondary,1
+1162,Unnamed Major Road 1514028532,secondary,1
+1163,Unnamed Major Road 1535136332,secondary,1
+1164,Unnamed Major Road 1535136334,secondary,1
+1165,Unnamed Major Road 1535136335,secondary,1
+1166,Unnamed Major Road 1536144079,trunk,1
+1167,Unnamed Major Road 1536340505,trunk,1
+1168,Unnamed Major Road 1536340509,trunk,1
+1169,Unnamed Major Road 1536340513,trunk,1
+1170,Unnamed Major Road 1536340514,trunk,1
+1171,Unnamed Major Road 1536340523,trunk,1
+1172,Unnamed Major Road 1536340524,trunk,1
+1173,Unnamed Major Road 1536770000,trunk,1
+1174,Unnamed Major Road 1536770002,trunk,1
+1175,Unnamed Major Road 1536770003,trunk,1
+1176,Unnamed Major Road 1536855569,secondary,1
+1177,Unnamed Major Road 1537426640,secondary,1
+1178,Unnamed Major Road 1537426642,primary,1
+1179,Unnamed Major Road 1537426643,primary,1
+1180,Unnamed Major Road 1537434665,primary,1
+1181,Unnamed Major Road 1537434666,primary,1
+1182,Unnamed Major Road 1537434667,primary,1
+1183,Unnamed Major Road 1539397215,trunk,1
+1184,Unnamed Major Road 1539397216,trunk,1
+1185,Unnamed Major Road 154215958,secondary,1
+1186,Unnamed Major Road 158288905,secondary,1
+1187,Unnamed Major Road 158288924,primary,1
+1188,Unnamed Major Road 158313928,trunk,1
+1189,Unnamed Major Road 166481852,primary,1
+1190,Unnamed Major Road 166482094,primary,1
+1191,Unnamed Major Road 166483491,primary,1
+1192,Unnamed Major Road 166749687,secondary,1
+1193,Unnamed Major Road 166749693,secondary,1
+1194,Unnamed Major Road 166750516,secondary,1
+1195,Unnamed Major Road 166753090,secondary,1
+1196,Unnamed Major Road 166848032,secondary,1
+1197,Unnamed Major Road 166848035,secondary,1
+1198,Unnamed Major Road 166851617,primary,1
+1199,Unnamed Major Road 166940743,secondary,1
+1200,Unnamed Major Road 166940748,secondary,1
+1201,Unnamed Major Road 166943453,secondary,1
+1202,Unnamed Major Road 166944690,secondary,1
+1203,Unnamed Major Road 166944691,secondary,1
+1204,Unnamed Major Road 166945785,secondary,1
+1205,Unnamed Major Road 166952951,secondary,1
+1206,Unnamed Major Road 166954435,primary,1
+1207,Unnamed Major Road 166954895,secondary,1
+1208,Unnamed Major Road 166955899,secondary,1
+1209,Unnamed Major Road 167046543,secondary,1
+1210,Unnamed Major Road 167046966,primary,1
+1211,Unnamed Major Road 167047653,secondary,1
+1212,Unnamed Major Road 167047656,secondary,1
+1213,Unnamed Major Road 167047662,secondary,1
+1214,Unnamed Major Road 167047736,secondary,1
+1215,Unnamed Major Road 167051099,secondary,1
+1216,Unnamed Major Road 167051609,secondary,1
+1217,Unnamed Major Road 167051974,secondary,1
+1218,Unnamed Major Road 167053167,primary,1
+1219,Unnamed Major Road 167186113,primary,1
+1220,Unnamed Major Road 167189377,primary,1
+1221,Unnamed Major Road 167194545,primary,1
+1222,Unnamed Major Road 167194546,secondary,1
+1223,Unnamed Major Road 167195170,primary,1
+1224,Unnamed Major Road 167195171,primary,1
+1225,Unnamed Major Road 167452031,secondary,1
+1226,Unnamed Major Road 167452386,secondary,1
+1227,Unnamed Major Road 167453443,secondary,1
+1228,Unnamed Major Road 167453624,secondary,1
+1229,Unnamed Major Road 167454053,secondary,1
+1230,Unnamed Major Road 167454978,secondary,1
+1231,Unnamed Major Road 167454979,secondary,1
+1232,Unnamed Major Road 167456088,secondary,1
+1233,Unnamed Major Road 167456090,secondary,1
+1234,Unnamed Major Road 167456091,secondary,1
+1235,Unnamed Major Road 167456092,secondary,1
+1236,Unnamed Major Road 167456692,secondary,1
+1237,Unnamed Major Road 167456694,secondary,1
+1238,Unnamed Major Road 167456697,secondary,1
+1239,Unnamed Major Road 167456700,secondary,1
+1240,Unnamed Major Road 167457326,secondary,1
+1241,Unnamed Major Road 167457328,secondary,1
+1242,Unnamed Major Road 167457476,secondary,1
+1243,Unnamed Major Road 167458863,secondary,1
+1244,Unnamed Major Road 167459401,secondary,1
+1245,Unnamed Major Road 167459402,secondary,1
+1246,Unnamed Major Road 167461851,secondary,1
+1247,Unnamed Major Road 167463204,secondary,1
+1248,Unnamed Major Road 167585225,secondary,1
+1249,Unnamed Major Road 167597695,secondary,1
+1250,Unnamed Major Road 167597697,secondary,1
+1251,Unnamed Major Road 167597713,secondary,1
+1252,Unnamed Major Road 167597716,secondary,1
+1253,Unnamed Major Road 167598139,secondary,1
+1254,Unnamed Major Road 167598140,secondary,1
+1255,Unnamed Major Road 167600368,secondary,1
+1256,Unnamed Major Road 167600376,secondary,1
+1257,Unnamed Major Road 167600670,secondary,1
+1258,Unnamed Major Road 167609756,secondary,1
+1259,Unnamed Major Road 167611609,primary,1
+1260,Unnamed Major Road 167613805,secondary,1
+1261,Unnamed Major Road 167613809,secondary,1
+1262,Unnamed Major Road 167615019,secondary,1
+1263,Unnamed Major Road 167615021,secondary,1
+1264,Unnamed Major Road 167952632,primary,1
+1265,Unnamed Major Road 167952633,secondary,1
+1266,Unnamed Major Road 167952634,primary,1
+1267,Unnamed Major Road 167954193,secondary,1
+1268,Unnamed Major Road 167954194,primary,1
+1269,Unnamed Major Road 167956385,primary,1
+1270,Unnamed Major Road 167957547,primary,1
+1271,Unnamed Major Road 167957555,secondary,1
+1272,Unnamed Major Road 167957556,primary,1
+1273,Unnamed Major Road 167957724,primary,1
+1274,Unnamed Major Road 167972834,primary,1
+1275,Unnamed Major Road 167973477,primary,1
+1276,Unnamed Major Road 167973486,primary,1
+1277,Unnamed Major Road 167973492,primary,1
+1278,Unnamed Major Road 167973493,primary,1
+1279,Unnamed Major Road 167974600,primary,1
+1280,Unnamed Major Road 167974601,primary,1
+1281,Unnamed Major Road 167976485,secondary,1
+1282,Unnamed Major Road 167976487,secondary,1
+1283,Unnamed Major Road 167977429,secondary,1
+1284,Unnamed Major Road 167977431,secondary,1
+1285,Unnamed Major Road 167983961,primary,1
+1286,Unnamed Major Road 167983966,primary,1
+1287,Unnamed Major Road 167985988,primary,1
+1288,Unnamed Major Road 167985989,primary,1
+1289,Unnamed Major Road 167986281,primary,1
+1290,Unnamed Major Road 167986282,primary,1
+1291,Unnamed Major Road 167991168,primary,1
+1292,Unnamed Major Road 167991169,primary,1
+1293,Unnamed Major Road 167992349,secondary,1
+1294,Unnamed Major Road 167992350,primary,1
+1295,Unnamed Major Road 167992351,secondary,1
+1296,Unnamed Major Road 167992352,secondary,1
+1297,Unnamed Major Road 167992353,secondary,1
+1298,Unnamed Major Road 168111543,secondary,1
+1299,Unnamed Major Road 168111545,secondary,1
+1300,Unnamed Major Road 168111997,secondary,1
+1301,Unnamed Major Road 168112000,secondary,1
+1302,Unnamed Major Road 168112001,secondary,1
+1303,Unnamed Major Road 168113801,secondary,1
+1304,Unnamed Major Road 168113804,secondary,1
+1305,Unnamed Major Road 168113813,secondary,1
+1306,Unnamed Major Road 168113818,secondary,1
+1307,Unnamed Major Road 168115642,secondary,1
+1308,Unnamed Major Road 168115646,secondary,1
+1309,Unnamed Major Road 168115650,secondary,1
+1310,Unnamed Major Road 168138321,secondary,1
+1311,Unnamed Major Road 168138742,secondary,1
+1312,Unnamed Major Road 168142322,secondary,1
+1313,Unnamed Major Road 168142324,secondary,1
+1314,Unnamed Major Road 168143537,secondary,1
+1315,Unnamed Major Road 168151366,secondary,1
+1316,Unnamed Major Road 168151367,secondary,1
+1317,Unnamed Major Road 168245051,secondary,1
+1318,Unnamed Major Road 168246611,primary,1
+1319,Unnamed Major Road 168246616,primary,1
+1320,Unnamed Major Road 168246620,primary,1
+1321,Unnamed Major Road 168253996,secondary,1
+1322,Unnamed Major Road 168254001,secondary,1
+1323,Unnamed Major Road 168254002,secondary,1
+1324,Unnamed Major Road 168256970,secondary,1
+1325,Unnamed Major Road 168256976,secondary,1
+1326,Unnamed Major Road 168262881,primary,1
+1327,Unnamed Major Road 168262882,primary,1
+1328,Unnamed Major Road 168274446,secondary,1
+1329,Unnamed Major Road 168281171,secondary,1
+1330,Unnamed Major Road 168398406,secondary,1
+1331,Unnamed Major Road 169417090,primary,1
+1332,Unnamed Major Road 169417094,primary,1
+1333,Unnamed Major Road 169417104,primary,1
+1334,Unnamed Major Road 169444386,primary,1
+1335,Unnamed Major Road 169444395,primary,1
+1336,Unnamed Major Road 169444414,primary,1
+1337,Unnamed Major Road 169452527,primary,1
+1338,Unnamed Major Road 169452531,primary,1
+1339,Unnamed Major Road 169452779,secondary,1
+1340,Unnamed Major Road 170331935,primary,1
+1341,Unnamed Major Road 171230626,trunk,1
+1342,Unnamed Major Road 171230627,trunk,1
+1343,Unnamed Major Road 171759522,secondary,1
+1344,Unnamed Major Road 171894159,secondary,1
+1345,Unnamed Major Road 171894161,secondary,1
+1346,Unnamed Major Road 171894162,secondary,1
+1347,Unnamed Major Road 171895373,trunk,1
+1348,Unnamed Major Road 171895905,secondary,1
+1349,Unnamed Major Road 171896663,trunk,1
+1350,Unnamed Major Road 171896664,secondary,1
+1351,Unnamed Major Road 171896665,secondary,1
+1352,Unnamed Major Road 171981503,secondary,1
+1353,Unnamed Major Road 171981504,secondary,1
+1354,Unnamed Major Road 172156185,secondary,1
+1355,Unnamed Major Road 172156192,secondary,1
+1356,Unnamed Major Road 172371663,secondary,1
+1357,Unnamed Major Road 172376735,secondary,1
+1358,Unnamed Major Road 172380638,secondary,1
+1359,Unnamed Major Road 172380639,secondary,1
+1360,Unnamed Major Road 172380640,secondary,1
+1361,Unnamed Major Road 172380642,secondary,1
+1362,Unnamed Major Road 172380643,secondary,1
+1363,Unnamed Major Road 172380645,secondary,1
+1364,Unnamed Major Road 172380648,secondary,1
+1365,Unnamed Major Road 172380650,secondary,1
+1366,Unnamed Major Road 172380651,secondary,1
+1367,Unnamed Major Road 172382694,secondary,1
+1368,Unnamed Major Road 172382701,secondary,1
+1369,Unnamed Major Road 172382702,secondary,1
+1370,Unnamed Major Road 172605501,secondary,1
+1371,Unnamed Major Road 172605502,secondary,1
+1372,Unnamed Major Road 172605504,secondary,1
+1373,Unnamed Major Road 172605505,secondary,1
+1374,Unnamed Major Road 172606031,secondary,1
+1375,Unnamed Major Road 172606032,secondary,1
+1376,Unnamed Major Road 172606033,secondary,1
+1377,Unnamed Major Road 172606037,secondary,1
+1378,Unnamed Major Road 172608773,secondary,1
+1379,Unnamed Major Road 172608776,secondary,1
+1380,Unnamed Major Road 172610573,secondary,1
+1381,Unnamed Major Road 172610574,secondary,1
+1382,Unnamed Major Road 172611349,secondary,1
+1383,Unnamed Major Road 172612649,primary,1
+1384,Unnamed Major Road 172613402,secondary,1
+1385,Unnamed Major Road 172613547,secondary,1
+1386,Unnamed Major Road 172613549,secondary,1
+1387,Unnamed Major Road 172613557,secondary,1
+1388,Unnamed Major Road 172613815,secondary,1
+1389,Unnamed Major Road 172614813,secondary,1
+1390,Unnamed Major Road 172614814,secondary,1
+1391,Unnamed Major Road 172614815,secondary,1
+1392,Unnamed Major Road 172614941,secondary,1
+1393,Unnamed Major Road 172614942,secondary,1
+1394,Unnamed Major Road 172617911,secondary,1
+1395,Unnamed Major Road 172617912,secondary,1
+1396,Unnamed Major Road 172617915,secondary,1
+1397,Unnamed Major Road 172618242,secondary,1
+1398,Unnamed Major Road 172618244,secondary,1
+1399,Unnamed Major Road 172618516,secondary,1
+1400,Unnamed Major Road 172621499,primary,1
+1401,Unnamed Major Road 172628119,primary,1
+1402,Unnamed Major Road 172631909,primary,1
+1403,Unnamed Major Road 172631911,secondary,1
+1404,Unnamed Major Road 172631918,secondary,1
+1405,Unnamed Major Road 172640176,primary,1
+1406,Unnamed Major Road 172640275,primary,1
+1407,Unnamed Major Road 172640276,primary,1
+1408,Unnamed Major Road 172641244,primary,1
+1409,Unnamed Major Road 172642288,secondary,1
+1410,Unnamed Major Road 172642293,secondary,1
+1411,Unnamed Major Road 172651437,primary,1
+1412,Unnamed Major Road 172652056,secondary,1
+1413,Unnamed Major Road 172652057,secondary,1
+1414,Unnamed Major Road 172652404,secondary,1
+1415,Unnamed Major Road 172652405,secondary,1
+1416,Unnamed Major Road 172655641,secondary,1
+1417,Unnamed Major Road 172655648,secondary,1
+1418,Unnamed Major Road 172656975,secondary,1
+1419,Unnamed Major Road 172656976,secondary,1
+1420,Unnamed Major Road 172656977,secondary,1
+1421,Unnamed Major Road 172656978,secondary,1
+1422,Unnamed Major Road 172656979,secondary,1
+1423,Unnamed Major Road 172658480,primary,1
+1424,Unnamed Major Road 172658481,primary,1
+1425,Unnamed Major Road 172658705,primary,1
+1426,Unnamed Major Road 172757285,secondary,1
+1427,Unnamed Major Road 172760785,secondary,1
+1428,Unnamed Major Road 172767883,secondary,1
+1429,Unnamed Major Road 172767886,secondary,1
+1430,Unnamed Major Road 172767888,secondary,1
+1431,Unnamed Major Road 172767890,secondary,1
+1432,Unnamed Major Road 172767891,secondary,1
+1433,Unnamed Major Road 172768206,secondary,1
+1434,Unnamed Major Road 172772639,secondary,1
+1435,Unnamed Major Road 172772656,secondary,1
+1436,Unnamed Major Road 172891913,primary,1
+1437,Unnamed Major Road 172891914,primary,1
+1438,Unnamed Major Road 172912373,secondary,1
+1439,Unnamed Major Road 172912374,secondary,1
+1440,Unnamed Major Road 172912375,secondary,1
+1441,Unnamed Major Road 172914328,primary,1
+1442,Unnamed Major Road 172915228,secondary,1
+1443,Unnamed Major Road 172915229,secondary,1
+1444,Unnamed Major Road 172915231,secondary,1
+1445,Unnamed Major Road 172915232,secondary,1
+1446,Unnamed Major Road 172915233,secondary,1
+1447,Unnamed Major Road 172915569,secondary,1
+1448,Unnamed Major Road 172915571,secondary,1
+1449,Unnamed Major Road 172915573,secondary,1
+1450,Unnamed Major Road 172916641,secondary,1
+1451,Unnamed Major Road 172916848,primary,1
+1452,Unnamed Major Road 172916849,primary,1
+1453,Unnamed Major Road 172916850,primary,1
+1454,Unnamed Major Road 172916851,primary,1
+1455,Unnamed Major Road 172918568,secondary,1
+1456,Unnamed Major Road 172918571,secondary,1
+1457,Unnamed Major Road 172918573,secondary,1
+1458,Unnamed Major Road 172918579,secondary,1
+1459,Unnamed Major Road 172922060,primary,1
+1460,Unnamed Major Road 172922063,secondary,1
+1461,Unnamed Major Road 172922064,secondary,1
+1462,Unnamed Major Road 172922067,primary,1
+1463,Unnamed Major Road 172922070,secondary,1
+1464,Unnamed Major Road 172922073,primary,1
+1465,Unnamed Major Road 172922077,secondary,1
+1466,Unnamed Major Road 172926528,secondary,1
+1467,Unnamed Major Road 172927506,primary,1
+1468,Unnamed Major Road 172927509,secondary,1
+1469,Unnamed Major Road 172927511,primary,1
+1470,Unnamed Major Road 172927514,primary,1
+1471,Unnamed Major Road 172931678,secondary,1
+1472,Unnamed Major Road 172931682,secondary,1
+1473,Unnamed Major Road 172931683,primary,1
+1474,Unnamed Major Road 172931684,secondary,1
+1475,Unnamed Major Road 172933138,secondary,1
+1476,Unnamed Major Road 172933958,secondary,1
+1477,Unnamed Major Road 172933959,secondary,1
+1478,Unnamed Major Road 172933971,secondary,1
+1479,Unnamed Major Road 172933972,secondary,1
+1480,Unnamed Major Road 172933973,secondary,1
+1481,Unnamed Major Road 173011240,primary,1
+1482,Unnamed Major Road 173023141,secondary,1
+1483,Unnamed Major Road 173023146,secondary,1
+1484,Unnamed Major Road 173037283,secondary,1
+1485,Unnamed Major Road 173130927,secondary,1
+1486,Unnamed Major Road 173130932,secondary,1
+1487,Unnamed Major Road 173130937,secondary,1
+1488,Unnamed Major Road 173130938,secondary,1
+1489,Unnamed Major Road 173130940,secondary,1
+1490,Unnamed Major Road 173132727,secondary,1
+1491,Unnamed Major Road 173132730,secondary,1
+1492,Unnamed Major Road 173132732,secondary,1
+1493,Unnamed Major Road 173132734,secondary,1
+1494,Unnamed Major Road 173132735,secondary,1
+1495,Unnamed Major Road 173134204,secondary,1
+1496,Unnamed Major Road 173142669,secondary,1
+1497,Unnamed Major Road 173143787,secondary,1
+1498,Unnamed Major Road 173147321,secondary,1
+1499,Unnamed Major Road 173147324,secondary,1
+1500,Unnamed Major Road 174746380,secondary,1
+1501,Unnamed Major Road 174746385,secondary,1
+1502,Unnamed Major Road 174746389,secondary,1
+1503,Unnamed Major Road 174755798,secondary,1
+1504,Unnamed Major Road 174755818,secondary,1
+1505,Unnamed Major Road 174755826,primary,1
+1506,Unnamed Major Road 174755828,secondary,1
+1507,Unnamed Major Road 174755835,primary,1
+1508,Unnamed Major Road 174760057,secondary,1
+1509,Unnamed Major Road 174760075,secondary,1
+1510,Unnamed Major Road 174910474,primary,1
+1511,Unnamed Major Road 174910480,primary,1
+1512,Unnamed Major Road 174910485,primary,1
+1513,Unnamed Major Road 174912899,secondary,1
+1514,Unnamed Major Road 175027078,primary,1
+1515,Unnamed Major Road 175027080,primary,1
+1516,Unnamed Major Road 175027087,primary,1
+1517,Unnamed Major Road 175027090,primary,1
+1518,Unnamed Major Road 175027514,primary,1
+1519,Unnamed Major Road 175070857,primary,1
+1520,Unnamed Major Road 175070861,primary,1
+1521,Unnamed Major Road 176705189,secondary,1
+1522,Unnamed Major Road 176706633,secondary,1
+1523,Unnamed Major Road 177121882,primary,1
+1524,Unnamed Major Road 177128193,primary,1
+1525,Unnamed Major Road 177128195,primary,1
+1526,Unnamed Major Road 177132488,primary,1
+1527,Unnamed Major Road 177132490,primary,1
+1528,Unnamed Major Road 177132491,primary,1
+1529,Unnamed Major Road 177133380,primary,1
+1530,Unnamed Major Road 177134771,secondary,1
+1531,Unnamed Major Road 177136486,primary,1
+1532,Unnamed Major Road 177140253,primary,1
+1533,Unnamed Major Road 177140254,primary,1
+1534,Unnamed Major Road 177140259,primary,1
+1535,Unnamed Major Road 177143665,secondary,1
+1536,Unnamed Major Road 177143674,primary,1
+1537,Unnamed Major Road 177143679,primary,1
+1538,Unnamed Major Road 177143687,primary,1
+1539,Unnamed Major Road 177144491,primary,1
+1540,Unnamed Major Road 177144496,primary,1
+1541,Unnamed Major Road 177267394,secondary,1
+1542,Unnamed Major Road 177267397,secondary,1
+1543,Unnamed Major Road 177290120,primary,1
+1544,Unnamed Major Road 178802150,secondary,1
+1545,Unnamed Major Road 178802153,secondary,1
+1546,Unnamed Major Road 178823726,secondary,1
+1547,Unnamed Major Road 178823745,secondary,1
+1548,Unnamed Major Road 178941070,secondary,1
+1549,Unnamed Major Road 180554991,secondary,1
+1550,Unnamed Major Road 180554993,secondary,1
+1551,Unnamed Major Road 180554994,secondary,1
+1552,Unnamed Major Road 180556660,secondary,1
+1553,Unnamed Major Road 180556664,secondary,1
+1554,Unnamed Major Road 180560365,secondary,1
+1555,Unnamed Major Road 180560366,secondary,1
+1556,Unnamed Major Road 180560369,secondary,1
+1557,Unnamed Major Road 180565524,secondary,1
+1558,Unnamed Major Road 196518634,secondary,1
+1559,Unnamed Major Road 198214113,secondary,1
+1560,Unnamed Major Road 203702745,secondary,1
+1561,Unnamed Major Road 211165826,secondary,1
+1562,Unnamed Major Road 215314635,primary,1
+1563,Unnamed Major Road 220004006,primary,1
+1564,Unnamed Major Road 222398338,primary,1
+1565,Unnamed Major Road 222398341,primary,1
+1566,Unnamed Major Road 222398344,primary,1
+1567,Unnamed Major Road 222398349,primary,1
+1568,Unnamed Major Road 222398351,primary,1
+1569,Unnamed Major Road 222398353,primary,1
+1570,Unnamed Major Road 222398355,primary,1
+1571,Unnamed Major Road 222486211,primary,1
+1572,Unnamed Major Road 222486212,primary,1
+1573,Unnamed Major Road 222486213,primary,1
+1574,Unnamed Major Road 222741945,primary,1
+1575,Unnamed Major Road 222741947,primary,1
+1576,Unnamed Major Road 223380527,primary,1
+1577,Unnamed Major Road 223514231,primary,1
+1578,Unnamed Major Road 223514232,primary,1
+1579,Unnamed Major Road 224061691,secondary,1
+1580,Unnamed Major Road 224495296,secondary,1
+1581,Unnamed Major Road 224495297,secondary,1
+1582,Unnamed Major Road 225100140,primary,1
+1583,Unnamed Major Road 225100141,primary,1
+1584,Unnamed Major Road 226357434,primary,1
+1585,Unnamed Major Road 227351265,trunk,1
+1586,Unnamed Major Road 227385820,secondary,1
+1587,Unnamed Major Road 227385821,secondary,1
+1588,Unnamed Major Road 227836885,primary,1
+1589,Unnamed Major Road 227836886,secondary,1
+1590,Unnamed Major Road 227836887,primary,1
+1591,Unnamed Major Road 227836888,secondary,1
+1592,Unnamed Major Road 227836889,primary,1
+1593,Unnamed Major Road 227836890,primary,1
+1594,Unnamed Major Road 22867462,secondary,1
+1595,Unnamed Major Road 22867478,primary,1
+1596,Unnamed Major Road 228746721,secondary,1
+1597,Unnamed Major Road 228746722,secondary,1
+1598,Unnamed Major Road 229431564,primary,1
+1599,Unnamed Major Road 229665136,secondary,1
+1600,Unnamed Major Road 229665137,secondary,1
+1601,Unnamed Major Road 229665138,secondary,1
+1602,Unnamed Major Road 229665141,secondary,1
+1603,Unnamed Major Road 229665142,secondary,1
+1604,Unnamed Major Road 229665144,secondary,1
+1605,Unnamed Major Road 229665150,secondary,1
+1606,Unnamed Major Road 229666178,secondary,1
+1607,Unnamed Major Road 229667172,secondary,1
+1608,Unnamed Major Road 229695294,primary,1
+1609,Unnamed Major Road 229695295,secondary,1
+1610,Unnamed Major Road 229799519,secondary,1
+1611,Unnamed Major Road 229799520,secondary,1
+1612,Unnamed Major Road 229802853,secondary,1
+1613,Unnamed Major Road 229802856,secondary,1
+1614,Unnamed Major Road 229803764,secondary,1
+1615,Unnamed Major Road 229812659,secondary,1
+1616,Unnamed Major Road 229812662,secondary,1
+1617,Unnamed Major Road 229812664,secondary,1
+1618,Unnamed Major Road 229812665,secondary,1
+1619,Unnamed Major Road 229812667,secondary,1
+1620,Unnamed Major Road 229812668,secondary,1
+1621,Unnamed Major Road 229812669,secondary,1
+1622,Unnamed Major Road 229812670,secondary,1
+1623,Unnamed Major Road 229812671,secondary,1
+1624,Unnamed Major Road 229812673,secondary,1
+1625,Unnamed Major Road 229819588,secondary,1
+1626,Unnamed Major Road 229819589,secondary,1
+1627,Unnamed Major Road 229819590,secondary,1
+1628,Unnamed Major Road 229819591,secondary,1
+1629,Unnamed Major Road 229819592,secondary,1
+1630,Unnamed Major Road 231000368,primary,1
+1631,Unnamed Major Road 231000369,primary,1
+1632,Unnamed Major Road 231000377,secondary,1
+1633,Unnamed Major Road 231000379,secondary,1
+1634,Unnamed Major Road 231000380,secondary,1
+1635,Unnamed Major Road 231000381,secondary,1
+1636,Unnamed Major Road 231000385,secondary,1
+1637,Unnamed Major Road 231000386,secondary,1
+1638,Unnamed Major Road 231000389,secondary,1
+1639,Unnamed Major Road 231000392,secondary,1
+1640,Unnamed Major Road 231000394,secondary,1
+1641,Unnamed Major Road 231000396,secondary,1
+1642,Unnamed Major Road 231000397,secondary,1
+1643,Unnamed Major Road 231000399,secondary,1
+1644,Unnamed Major Road 231000402,secondary,1
+1645,Unnamed Major Road 231000408,secondary,1
+1646,Unnamed Major Road 231000411,primary,1
+1647,Unnamed Major Road 231000412,secondary,1
+1648,Unnamed Major Road 231000413,secondary,1
+1649,Unnamed Major Road 231000418,secondary,1
+1650,Unnamed Major Road 231000420,secondary,1
+1651,Unnamed Major Road 232445957,primary,1
+1652,Unnamed Major Road 232445974,primary,1
+1653,Unnamed Major Road 244329800,primary,1
+1654,Unnamed Major Road 249488534,primary,1
+1655,Unnamed Major Road 259430336,primary,1
+1656,Unnamed Major Road 260517679,secondary,1
+1657,Unnamed Major Road 260517683,secondary,1
+1658,Unnamed Major Road 260517693,secondary,1
+1659,Unnamed Major Road 260517695,secondary,1
+1660,Unnamed Major Road 260814714,trunk,1
+1661,Unnamed Major Road 260814718,secondary,1
+1662,Unnamed Major Road 260814727,trunk,1
+1663,Unnamed Major Road 260814733,secondary,1
+1664,Unnamed Major Road 260816864,secondary,1
+1665,Unnamed Major Road 261249262,secondary,1
+1666,Unnamed Major Road 262097566,secondary,1
+1667,Unnamed Major Road 280560152,secondary,1
+1668,Unnamed Major Road 287865793,secondary,1
+1669,Unnamed Major Road 28825820,trunk,1
+1670,Unnamed Major Road 28841148,secondary,1
+1671,Unnamed Major Road 28938831,secondary,1
+1672,Unnamed Major Road 28939933,secondary,1
+1673,Unnamed Major Road 28939941,secondary,1
+1674,Unnamed Major Road 28945291,primary,1
+1675,Unnamed Major Road 28947443,secondary,1
+1676,Unnamed Major Road 28947444,secondary,1
+1677,Unnamed Major Road 28947655,secondary,1
+1678,Unnamed Major Road 28956268,secondary,1
+1679,Unnamed Major Road 28956272,secondary,1
+1680,Unnamed Major Road 29077851,secondary,1
+1681,Unnamed Major Road 29078124,secondary,1
+1682,Unnamed Major Road 29078170,primary,1
+1683,Unnamed Major Road 29078193,secondary,1
+1684,Unnamed Major Road 29107341,primary,1
+1685,Unnamed Major Road 29107349,primary,1
+1686,Unnamed Major Road 29107380,primary,1
+1687,Unnamed Major Road 29107407,primary,1
+1688,Unnamed Major Road 29108030,primary,1
+1689,Unnamed Major Road 29116561,secondary,1
+1690,Unnamed Major Road 29116565,secondary,1
+1691,Unnamed Major Road 29132215,primary,1
+1692,Unnamed Major Road 29132217,primary,1
+1693,Unnamed Major Road 29132303,primary,1
+1694,Unnamed Major Road 29133391,primary,1
+1695,Unnamed Major Road 29141923,primary,1
+1696,Unnamed Major Road 29142484,secondary,1
+1697,Unnamed Major Road 29142879,trunk,1
+1698,Unnamed Major Road 29143005,trunk,1
+1699,Unnamed Major Road 29143007,trunk,1
+1700,Unnamed Major Road 29143012,trunk,1
+1701,Unnamed Major Road 29143021,secondary,1
+1702,Unnamed Major Road 29143912,secondary,1
+1703,Unnamed Major Road 29143917,secondary,1
+1704,Unnamed Major Road 29156254,secondary,1
+1705,Unnamed Major Road 29157356,primary,1
+1706,Unnamed Major Road 29157357,primary,1
+1707,Unnamed Major Road 29326088,secondary,1
+1708,Unnamed Major Road 29340300,primary,1
+1709,Unnamed Major Road 29361153,primary,1
+1710,Unnamed Major Road 29372925,primary,1
+1711,Unnamed Major Road 29372926,primary,1
+1712,Unnamed Major Road 29372930,primary,1
+1713,Unnamed Major Road 29372972,primary,1
+1714,Unnamed Major Road 29372974,primary,1
+1715,Unnamed Major Road 29373071,primary,1
+1716,Unnamed Major Road 29373072,primary,1
+1717,Unnamed Major Road 29373078,primary,1
+1718,Unnamed Major Road 29375467,primary,1
+1719,Unnamed Major Road 29376357,secondary,1
+1720,Unnamed Major Road 29378634,secondary,1
+1721,Unnamed Major Road 29384566,secondary,1
+1722,Unnamed Major Road 29384567,secondary,1
+1723,Unnamed Major Road 29491791,secondary,1
+1724,Unnamed Major Road 29491849,secondary,1
+1725,Unnamed Major Road 29492514,secondary,1
+1726,Unnamed Major Road 29492788,secondary,1
+1727,Unnamed Major Road 29492833,secondary,1
+1728,Unnamed Major Road 30392051,primary,1
+1729,Unnamed Major Road 313584722,secondary,1
+1730,Unnamed Major Road 317623294,secondary,1
+1731,Unnamed Major Road 317796285,primary,1
+1732,Unnamed Major Road 317807052,secondary,1
+1733,Unnamed Major Road 317807053,secondary,1
+1734,Unnamed Major Road 320244140,primary,1
+1735,Unnamed Major Road 321002341,secondary,1
+1736,Unnamed Major Road 323895536,secondary,1
+1737,Unnamed Major Road 323895559,secondary,1
+1738,Unnamed Major Road 323895561,secondary,1
+1739,Unnamed Major Road 326046766,secondary,1
+1740,Unnamed Major Road 326198932,secondary,1
+1741,Unnamed Major Road 326198933,secondary,1
+1742,Unnamed Major Road 326202084,secondary,1
+1743,Unnamed Major Road 326202085,secondary,1
+1744,Unnamed Major Road 326202087,secondary,1
+1745,Unnamed Major Road 326677921,secondary,1
+1746,Unnamed Major Road 326677922,secondary,1
+1747,Unnamed Major Road 326677924,primary,1
+1748,Unnamed Major Road 326680942,primary,1
+1749,Unnamed Major Road 326680944,primary,1
+1750,Unnamed Major Road 326731574,secondary,1
+1751,Unnamed Major Road 326731575,secondary,1
+1752,Unnamed Major Road 326732733,secondary,1
+1753,Unnamed Major Road 326732734,primary,1
+1754,Unnamed Major Road 326733275,primary,1
+1755,Unnamed Major Road 326733278,primary,1
+1756,Unnamed Major Road 326736143,primary,1
+1757,Unnamed Major Road 326738608,secondary,1
+1758,Unnamed Major Road 326738610,primary,1
+1759,Unnamed Major Road 326738614,primary,1
+1760,Unnamed Major Road 326738615,secondary,1
+1761,Unnamed Major Road 326739558,secondary,1
+1762,Unnamed Major Road 326854341,secondary,1
+1763,Unnamed Major Road 326854344,secondary,1
+1764,Unnamed Major Road 326854346,secondary,1
+1765,Unnamed Major Road 326854347,secondary,1
+1766,Unnamed Major Road 326854353,secondary,1
+1767,Unnamed Major Road 326854355,secondary,1
+1768,Unnamed Major Road 326856782,secondary,1
+1769,Unnamed Major Road 326856785,secondary,1
+1770,Unnamed Major Road 327226548,secondary,1
+1771,Unnamed Major Road 330329395,secondary,1
+1772,Unnamed Major Road 330329401,secondary,1
+1773,Unnamed Major Road 330329404,secondary,1
+1774,Unnamed Major Road 338492264,secondary,1
+1775,Unnamed Major Road 338492265,secondary,1
+1776,Unnamed Major Road 338492267,secondary,1
+1777,Unnamed Major Road 338492280,secondary,1
+1778,Unnamed Major Road 338768421,secondary,1
+1779,Unnamed Major Road 353185280,secondary,1
+1780,Unnamed Major Road 353185283,secondary,1
+1781,Unnamed Major Road 353185284,secondary,1
+1782,Unnamed Major Road 353187780,secondary,1
+1783,Unnamed Major Road 353187781,secondary,1
+1784,Unnamed Major Road 353208851,primary,1
+1785,Unnamed Major Road 353208855,secondary,1
+1786,Unnamed Major Road 353217717,secondary,1
+1787,Unnamed Major Road 353217718,secondary,1
+1788,Unnamed Major Road 359731207,primary,1
+1789,Unnamed Major Road 359731213,primary,1
+1790,Unnamed Major Road 361155385,primary,1
+1791,Unnamed Major Road 363780199,primary,1
+1792,Unnamed Major Road 363780200,primary,1
+1793,Unnamed Major Road 363780201,secondary,1
+1794,Unnamed Major Road 363795575,secondary,1
+1795,Unnamed Major Road 363795576,secondary,1
+1796,Unnamed Major Road 363795577,secondary,1
+1797,Unnamed Major Road 363812438,primary,1
+1798,Unnamed Major Road 363812439,primary,1
+1799,Unnamed Major Road 364215160,secondary,1
+1800,Unnamed Major Road 364941838,secondary,1
+1801,Unnamed Major Road 364941840,primary,1
+1802,Unnamed Major Road 364951564,secondary,1
+1803,Unnamed Major Road 364951565,secondary,1
+1804,Unnamed Major Road 365182724,primary,1
+1805,Unnamed Major Road 365182725,primary,1
+1806,Unnamed Major Road 365182726,primary,1
+1807,Unnamed Major Road 368911787,secondary,1
+1808,Unnamed Major Road 36927198,secondary,1
+1809,Unnamed Major Road 36931863,secondary,1
+1810,Unnamed Major Road 36931870,secondary,1
+1811,Unnamed Major Road 36964392,secondary,1
+1812,Unnamed Major Road 373496695,secondary,1
+1813,Unnamed Major Road 373496696,secondary,1
+1814,Unnamed Major Road 373496700,secondary,1
+1815,Unnamed Major Road 373496707,secondary,1
+1816,Unnamed Major Road 373496708,secondary,1
+1817,Unnamed Major Road 375046624,secondary,1
+1818,Unnamed Major Road 375046625,secondary,1
+1819,Unnamed Major Road 37571583,secondary,1
+1820,Unnamed Major Road 37574230,secondary,1
+1821,Unnamed Major Road 37576248,secondary,1
+1822,Unnamed Major Road 37576576,primary,1
+1823,Unnamed Major Road 37576973,secondary,1
+1824,Unnamed Major Road 37586620,secondary,1
+1825,Unnamed Major Road 379871397,secondary,1
+1826,Unnamed Major Road 379871403,secondary,1
+1827,Unnamed Major Road 379871404,secondary,1
+1828,Unnamed Major Road 379872171,secondary,1
+1829,Unnamed Major Road 379872174,secondary,1
+1830,Unnamed Major Road 379873905,secondary,1
+1831,Unnamed Major Road 381421612,secondary,1
+1832,Unnamed Major Road 381424046,secondary,1
+1833,Unnamed Major Road 381424047,secondary,1
+1834,Unnamed Major Road 381424533,secondary,1
+1835,Unnamed Major Road 384278531,primary,1
+1836,Unnamed Major Road 384278532,primary,1
+1837,Unnamed Major Road 384304995,secondary,1
+1838,Unnamed Major Road 384314418,secondary,1
+1839,Unnamed Major Road 385982570,secondary,1
+1840,Unnamed Major Road 386749312,secondary,1
+1841,Unnamed Major Road 386857276,secondary,1
+1842,Unnamed Major Road 386857659,secondary,1
+1843,Unnamed Major Road 386857766,secondary,1
+1844,Unnamed Major Road 386857767,secondary,1
+1845,Unnamed Major Road 386857903,secondary,1
+1846,Unnamed Major Road 386858157,secondary,1
+1847,Unnamed Major Road 386858158,primary,1
+1848,Unnamed Major Road 389829386,secondary,1
+1849,Unnamed Major Road 389829676,secondary,1
+1850,Unnamed Major Road 395502463,secondary,1
+1851,Unnamed Major Road 395504269,secondary,1
+1852,Unnamed Major Road 395504270,secondary,1
+1853,Unnamed Major Road 395504271,secondary,1
+1854,Unnamed Major Road 395564573,secondary,1
+1855,Unnamed Major Road 397409214,secondary,1
+1856,Unnamed Major Road 397409216,secondary,1
+1857,Unnamed Major Road 397448941,primary,1
+1858,Unnamed Major Road 397556912,primary,1
+1859,Unnamed Major Road 397730686,primary,1
+1860,Unnamed Major Road 397735812,secondary,1
+1861,Unnamed Major Road 397736109,secondary,1
+1862,Unnamed Major Road 398493075,secondary,1
+1863,Unnamed Major Road 398493076,secondary,1
+1864,Unnamed Major Road 398493078,secondary,1
+1865,Unnamed Major Road 398493079,secondary,1
+1866,Unnamed Major Road 403249369,secondary,1
+1867,Unnamed Major Road 403249373,secondary,1
+1868,Unnamed Major Road 403249375,secondary,1
+1869,Unnamed Major Road 411770624,secondary,1
+1870,Unnamed Major Road 424699998,secondary,1
+1871,Unnamed Major Road 424700001,secondary,1
+1872,Unnamed Major Road 436823774,primary,1
+1873,Unnamed Major Road 438118589,primary,1
+1874,Unnamed Major Road 440021988,secondary,1
+1875,Unnamed Major Road 440463250,primary,1
+1876,Unnamed Major Road 443371975,primary,1
+1877,Unnamed Major Road 443725540,primary,1
+1878,Unnamed Major Road 443957461,secondary,1
+1879,Unnamed Major Road 443957862,secondary,1
+1880,Unnamed Major Road 446098829,secondary,1
+1881,Unnamed Major Road 446098836,secondary,1
+1882,Unnamed Major Road 446470903,secondary,1
+1883,Unnamed Major Road 448102061,secondary,1
+1884,Unnamed Major Road 448102108,secondary,1
+1885,Unnamed Major Road 448102199,secondary,1
+1886,Unnamed Major Road 448755551,secondary,1
+1887,Unnamed Major Road 449247387,secondary,1
+1888,Unnamed Major Road 449482873,primary,1
+1889,Unnamed Major Road 449482874,primary,1
+1890,Unnamed Major Road 451491890,secondary,1
+1891,Unnamed Major Road 452666554,secondary,1
+1892,Unnamed Major Road 452816354,primary,1
+1893,Unnamed Major Road 455228027,primary,1
+1894,Unnamed Major Road 458176697,secondary,1
+1895,Unnamed Major Road 458176698,secondary,1
+1896,Unnamed Major Road 458658061,secondary,1
+1897,Unnamed Major Road 461163577,primary,1
+1898,Unnamed Major Road 461163578,primary,1
+1899,Unnamed Major Road 461163579,primary,1
+1900,Unnamed Major Road 462309793,secondary,1
+1901,Unnamed Major Road 462310943,secondary,1
+1902,Unnamed Major Road 462311823,secondary,1
+1903,Unnamed Major Road 462313649,secondary,1
+1904,Unnamed Major Road 462313683,secondary,1
+1905,Unnamed Major Road 472812847,primary,1
+1906,Unnamed Major Road 472812848,primary,1
+1907,Unnamed Major Road 473529357,secondary,1
+1908,Unnamed Major Road 473530166,secondary,1
+1909,Unnamed Major Road 473530243,secondary,1
+1910,Unnamed Major Road 473530632,secondary,1
+1911,Unnamed Major Road 473530717,secondary,1
+1912,Unnamed Major Road 473532728,secondary,1
+1913,Unnamed Major Road 473532750,secondary,1
+1914,Unnamed Major Road 473532881,secondary,1
+1915,Unnamed Major Road 473532939,secondary,1
+1916,Unnamed Major Road 476225835,secondary,1
+1917,Unnamed Major Road 478010829,secondary,1
+1918,Unnamed Major Road 478010831,secondary,1
+1919,Unnamed Major Road 479435708,secondary,1
+1920,Unnamed Major Road 479435709,secondary,1
+1921,Unnamed Major Road 480387943,secondary,1
+1922,Unnamed Major Road 485686609,secondary,1
+1923,Unnamed Major Road 485686610,secondary,1
+1924,Unnamed Major Road 48593127,secondary,1
+1925,Unnamed Major Road 487542179,secondary,1
+1926,Unnamed Major Road 498176251,secondary,1
+1927,Unnamed Major Road 50278793,secondary,1
+1928,Unnamed Major Road 503059861,secondary,1
+1929,Unnamed Major Road 503161304,secondary,1
+1930,Unnamed Major Road 503161305,secondary,1
+1931,Unnamed Major Road 506453527,secondary,1
+1932,Unnamed Major Road 525614047,secondary,1
+1933,Unnamed Major Road 525615017,secondary,1
+1934,Unnamed Major Road 525615298,secondary,1
+1935,Unnamed Major Road 526111436,primary,1
+1936,Unnamed Major Road 526117107,primary,1
+1937,Unnamed Major Road 526117567,primary,1
+1938,Unnamed Major Road 526118526,secondary,1
+1939,Unnamed Major Road 526124938,secondary,1
+1940,Unnamed Major Road 533280005,secondary,1
+1941,Unnamed Major Road 535890872,primary,1
+1942,Unnamed Major Road 539200823,secondary,1
+1943,Unnamed Major Road 548280150,secondary,1
+1944,Unnamed Major Road 55376177,secondary,1
+1945,Unnamed Major Road 564476849,secondary,1
+1946,Unnamed Major Road 566694914,trunk,1
+1947,Unnamed Major Road 566694917,trunk,1
+1948,Unnamed Major Road 566694921,trunk,1
+1949,Unnamed Major Road 566699798,trunk,1
+1950,Unnamed Major Road 566969507,secondary,1
+1951,Unnamed Major Road 566969512,secondary,1
+1952,Unnamed Major Road 566969514,secondary,1
+1953,Unnamed Major Road 566969516,secondary,1
+1954,Unnamed Major Road 572523428,secondary,1
+1955,Unnamed Major Road 585470688,primary,1
+1956,Unnamed Major Road 588054823,trunk,1
+1957,Unnamed Major Road 603339893,secondary,1
+1958,Unnamed Major Road 62325359,primary,1
+1959,Unnamed Major Road 62325376,primary,1
+1960,Unnamed Major Road 62330190,primary,1
+1961,Unnamed Major Road 62330196,primary,1
+1962,Unnamed Major Road 62332984,secondary,1
+1963,Unnamed Major Road 62332994,secondary,1
+1964,Unnamed Major Road 62332995,secondary,1
+1965,Unnamed Major Road 62333025,secondary,1
+1966,Unnamed Major Road 62333030,secondary,1
+1967,Unnamed Major Road 62333032,secondary,1
+1968,Unnamed Major Road 628316977,primary,1
+1969,Unnamed Major Road 628316978,primary,1
+1970,Unnamed Major Road 639756432,primary,1
+1971,Unnamed Major Road 639781911,primary,1
+1972,Unnamed Major Road 639781913,primary,1
+1973,Unnamed Major Road 639781923,primary,1
+1974,Unnamed Major Road 639781926,primary,1
+1975,Unnamed Major Road 639797267,primary,1
+1976,Unnamed Major Road 639797269,primary,1
+1977,Unnamed Major Road 639797299,trunk,1
+1978,Unnamed Major Road 639797300,trunk,1
+1979,Unnamed Major Road 641648643,secondary,1
+1980,Unnamed Major Road 650581334,primary,1
+1981,Unnamed Major Road 651005221,secondary,1
+1982,Unnamed Major Road 653919188,secondary,1
+1983,Unnamed Major Road 654562535,secondary,1
+1984,Unnamed Major Road 66443389,secondary,1
+1985,Unnamed Major Road 668925400,secondary,1
+1986,Unnamed Major Road 668925402,secondary,1
+1987,Unnamed Major Road 673070842,secondary,1
+1988,Unnamed Major Road 673289617,secondary,1
+1989,Unnamed Major Road 675209451,secondary,1
+1990,Unnamed Major Road 675209452,secondary,1
+1991,Unnamed Major Road 678094189,secondary,1
+1992,Unnamed Major Road 678094190,secondary,1
+1993,Unnamed Major Road 678433811,secondary,1
+1994,Unnamed Major Road 678433812,secondary,1
+1995,Unnamed Major Road 679771328,secondary,1
+1996,Unnamed Major Road 679795330,primary,1
+1997,Unnamed Major Road 680287160,secondary,1
+1998,Unnamed Major Road 680287248,secondary,1
+1999,Unnamed Major Road 680856926,secondary,1
+2000,Unnamed Major Road 680856927,secondary,1
+2001,Unnamed Major Road 680856928,secondary,1
+2002,Unnamed Major Road 680856929,secondary,1
+2003,Unnamed Major Road 687390908,secondary,1
+2004,Unnamed Major Road 687390909,secondary,1
+2005,Unnamed Major Road 687394672,secondary,1
+2006,Unnamed Major Road 687394673,secondary,1
+2007,Unnamed Major Road 687394676,secondary,1
+2008,Unnamed Major Road 687394677,secondary,1
+2009,Unnamed Major Road 688541946,secondary,1
+2010,Unnamed Major Road 697624620,secondary,1
+2011,Unnamed Major Road 702827914,secondary,1
+2012,Unnamed Major Road 702827915,secondary,1
+2013,Unnamed Major Road 721581597,secondary,1
+2014,Unnamed Major Road 721581598,secondary,1
+2015,Unnamed Major Road 721581600,secondary,1
+2016,Unnamed Major Road 721581601,secondary,1
+2017,Unnamed Major Road 721581602,secondary,1
+2018,Unnamed Major Road 721581603,secondary,1
+2019,Unnamed Major Road 722144552,secondary,1
+2020,Unnamed Major Road 722144553,secondary,1
+2021,Unnamed Major Road 729706276,secondary,1
+2022,Unnamed Major Road 733453721,primary,1
+2023,Unnamed Major Road 733453722,primary,1
+2024,Unnamed Major Road 733453723,primary,1
+2025,Unnamed Major Road 734328902,primary,1
+2026,Unnamed Major Road 734329883,secondary,1
+2027,Unnamed Major Road 734692988,primary,1
+2028,Unnamed Major Road 740043693,secondary,1
+2029,Unnamed Major Road 740043694,secondary,1
+2030,Unnamed Major Road 740043695,secondary,1
+2031,Unnamed Major Road 740043696,primary,1
+2032,Unnamed Major Road 740052543,secondary,1
+2033,Unnamed Major Road 740052544,secondary,1
+2034,Unnamed Major Road 740132130,secondary,1
+2035,Unnamed Major Road 740132131,primary,1
+2036,Unnamed Major Road 740509828,secondary,1
+2037,Unnamed Major Road 740509833,secondary,1
+2038,Unnamed Major Road 740509851,secondary,1
+2039,Unnamed Major Road 743154157,secondary,1
+2040,Unnamed Major Road 743154160,secondary,1
+2041,Unnamed Major Road 743154162,secondary,1
+2042,Unnamed Major Road 743154163,secondary,1
+2043,Unnamed Major Road 743154164,secondary,1
+2044,Unnamed Major Road 743162711,secondary,1
+2045,Unnamed Major Road 743162712,secondary,1
+2046,Unnamed Major Road 743162714,secondary,1
+2047,Unnamed Major Road 743162715,secondary,1
+2048,Unnamed Major Road 743162716,secondary,1
+2049,Unnamed Major Road 743162718,secondary,1
+2050,Unnamed Major Road 743162720,secondary,1
+2051,Unnamed Major Road 743162721,secondary,1
+2052,Unnamed Major Road 743162722,secondary,1
+2053,Unnamed Major Road 743162723,secondary,1
+2054,Unnamed Major Road 743167228,secondary,1
+2055,Unnamed Major Road 754760409,primary,1
+2056,Unnamed Major Road 754779337,secondary,1
+2057,Unnamed Major Road 755056557,secondary,1
+2058,Unnamed Major Road 755056558,secondary,1
+2059,Unnamed Major Road 755058315,secondary,1
+2060,Unnamed Major Road 757099868,secondary,1
+2061,Unnamed Major Road 757099884,primary,1
+2062,Unnamed Major Road 757099885,primary,1
+2063,Unnamed Major Road 757099890,secondary,1
+2064,Unnamed Major Road 757101429,secondary,1
+2065,Unnamed Major Road 757101430,secondary,1
+2066,Unnamed Major Road 757101432,secondary,1
+2067,Unnamed Major Road 757101437,primary,1
+2068,Unnamed Major Road 757101441,secondary,1
+2069,Unnamed Major Road 757101442,secondary,1
+2070,Unnamed Major Road 757101443,secondary,1
+2071,Unnamed Major Road 757101444,secondary,1
+2072,Unnamed Major Road 757101445,secondary,1
+2073,Unnamed Major Road 757101446,secondary,1
+2074,Unnamed Major Road 757101447,secondary,1
+2075,Unnamed Major Road 757102093,secondary,1
+2076,Unnamed Major Road 757102094,secondary,1
+2077,Unnamed Major Road 757102095,secondary,1
+2078,Unnamed Major Road 757102096,secondary,1
+2079,Unnamed Major Road 757103549,secondary,1
+2080,Unnamed Major Road 757107600,primary,1
+2081,Unnamed Major Road 757107601,primary,1
+2082,Unnamed Major Road 757107606,primary,1
+2083,Unnamed Major Road 757107607,primary,1
+2084,Unnamed Major Road 757107616,trunk,1
+2085,Unnamed Major Road 758321859,secondary,1
+2086,Unnamed Major Road 758321860,secondary,1
+2087,Unnamed Major Road 758321861,secondary,1
+2088,Unnamed Major Road 759199105,trunk,1
+2089,Unnamed Major Road 759199106,trunk,1
+2090,Unnamed Major Road 759565133,secondary,1
+2091,Unnamed Major Road 759565135,secondary,1
+2092,Unnamed Major Road 759565136,secondary,1
+2093,Unnamed Major Road 761384079,secondary,1
+2094,Unnamed Major Road 761384082,secondary,1
+2095,Unnamed Major Road 761384083,secondary,1
+2096,Unnamed Major Road 770281947,primary,1
+2097,Unnamed Major Road 775062610,secondary,1
+2098,Unnamed Major Road 808073817,secondary,1
+2099,Unnamed Major Road 808073823,primary,1
+2100,Unnamed Major Road 816601250,secondary,1
+2101,Unnamed Major Road 816601251,secondary,1
+2102,Unnamed Major Road 817436842,secondary,1
+2103,Unnamed Major Road 817436844,secondary,1
+2104,Unnamed Major Road 820370028,secondary,1
+2105,Unnamed Major Road 820370030,secondary,1
+2106,Unnamed Major Road 821508754,secondary,1
+2107,Unnamed Major Road 821508756,secondary,1
+2108,Unnamed Major Road 821508757,secondary,1
+2109,Unnamed Major Road 821508759,secondary,1
+2110,Unnamed Major Road 821508761,secondary,1
+2111,Unnamed Major Road 821511446,secondary,1
+2112,Unnamed Major Road 821511447,secondary,1
+2113,Unnamed Major Road 821511448,secondary,1
+2114,Unnamed Major Road 821511449,secondary,1
+2115,Unnamed Major Road 821511451,secondary,1
+2116,Unnamed Major Road 821511452,secondary,1
+2117,Unnamed Major Road 821511453,secondary,1
+2118,Unnamed Major Road 821511454,secondary,1
+2119,Unnamed Major Road 821511457,secondary,1
+2120,Unnamed Major Road 821511458,secondary,1
+2121,Unnamed Major Road 821511460,secondary,1
+2122,Unnamed Major Road 821511461,secondary,1
+2123,Unnamed Major Road 821511462,secondary,1
+2124,Unnamed Major Road 822075656,secondary,1
+2125,Unnamed Major Road 825443688,primary,1
+2126,Unnamed Major Road 825443689,primary,1
+2127,Unnamed Major Road 825443690,primary,1
+2128,Unnamed Major Road 825443691,primary,1
+2129,Unnamed Major Road 833120935,secondary,1
+2130,Unnamed Major Road 833120936,secondary,1
+2131,Unnamed Major Road 840565012,trunk,1
+2132,Unnamed Major Road 84638899,secondary,1
+2133,Unnamed Major Road 84643520,secondary,1
+2134,Unnamed Major Road 897420113,secondary,1
+2135,Unnamed Major Road 897444363,secondary,1
+2136,Unnamed Major Road 897444364,secondary,1
+2137,Unnamed Major Road 897909613,secondary,1
+2138,Unnamed Major Road 897909615,secondary,1
+2139,Unnamed Major Road 897924014,secondary,1
+2140,Unnamed Major Road 897924015,secondary,1
+2141,Unnamed Major Road 897924016,secondary,1
+2142,Unnamed Major Road 897924017,secondary,1
+2143,Unnamed Major Road 898254198,secondary,1
+2144,Unnamed Major Road 898254199,secondary,1
+2145,Unnamed Major Road 898254200,secondary,1
+2146,Unnamed Major Road 898254201,secondary,1
+2147,Unnamed Major Road 898254202,secondary,1
+2148,Unnamed Major Road 898254203,secondary,1
+2149,Unnamed Major Road 898254204,secondary,1
+2150,Unnamed Major Road 901032744,primary,1
+2151,Unnamed Major Road 901864415,secondary,1
+2152,Unnamed Major Road 901864416,secondary,1
+2153,Unnamed Major Road 902505968,secondary,1
+2154,Unnamed Major Road 902507568,primary,1
+2155,Unnamed Major Road 902529786,secondary,1
+2156,Unnamed Major Road 902581343,secondary,1
+2157,Unnamed Major Road 902581344,secondary,1
+2158,Unnamed Major Road 902641275,secondary,1
+2159,Unnamed Major Road 902641276,secondary,1
+2160,Unnamed Major Road 902641277,secondary,1
+2161,Unnamed Major Road 902641278,secondary,1
+2162,Unnamed Major Road 902882687,secondary,1
+2163,Unnamed Major Road 902886885,secondary,1
+2164,Unnamed Major Road 902886886,secondary,1
+2165,Unnamed Major Road 902886891,secondary,1
+2166,Unnamed Major Road 902886892,secondary,1
+2167,Unnamed Major Road 902894480,secondary,1
+2168,Unnamed Major Road 902894481,secondary,1
+2169,Unnamed Major Road 902898425,secondary,1
+2170,Unnamed Major Road 902898426,secondary,1
+2171,Unnamed Major Road 902907652,secondary,1
+2172,Unnamed Major Road 902912144,secondary,1
+2173,Unnamed Major Road 902912145,secondary,1
+2174,Unnamed Major Road 902912149,secondary,1
+2175,Unnamed Major Road 902912150,secondary,1
+2176,Unnamed Major Road 902967425,secondary,1
+2177,Unnamed Major Road 902967426,secondary,1
+2178,Unnamed Major Road 903290821,secondary,1
+2179,Unnamed Major Road 903290822,secondary,1
+2180,Unnamed Major Road 903290823,secondary,1
+2181,Unnamed Major Road 903636319,secondary,1
+2182,Unnamed Major Road 903636320,secondary,1
+2183,Unnamed Major Road 903636321,secondary,1
+2184,Unnamed Major Road 903636322,secondary,1
+2185,Unnamed Major Road 903636323,secondary,1
+2186,Unnamed Major Road 903652129,secondary,1
+2187,Unnamed Major Road 903737580,primary,1
+2188,Unnamed Major Road 903737581,primary,1
+2189,Unnamed Major Road 903737582,primary,1
+2190,Unnamed Major Road 903748346,secondary,1
+2191,Unnamed Major Road 903748348,secondary,1
+2192,Unnamed Major Road 904347495,secondary,1
+2193,Unnamed Major Road 904347496,secondary,1
+2194,Unnamed Major Road 904347497,secondary,1
+2195,Unnamed Major Road 904379980,secondary,1
+2196,Unnamed Major Road 904379981,secondary,1
+2197,Unnamed Major Road 904389667,secondary,1
+2198,Unnamed Major Road 905302433,secondary,1
+2199,Unnamed Major Road 905302435,primary,1
+2200,Unnamed Major Road 905757489,secondary,1
+2201,Unnamed Major Road 907723731,primary,1
+2202,Unnamed Major Road 907723733,primary,1
+2203,Unnamed Major Road 910456399,secondary,1
+2204,Unnamed Major Road 910456400,secondary,1
+2205,Unnamed Major Road 910740104,primary,1
+2206,Unnamed Major Road 913461767,secondary,1
+2207,Unnamed Major Road 913461768,secondary,1
+2208,Unnamed Major Road 913461769,secondary,1
+2209,Unnamed Major Road 913461770,secondary,1
+2210,Unnamed Major Road 915001614,secondary,1
+2211,Unnamed Major Road 915798336,secondary,1
+2212,Unnamed Major Road 91581273,primary,1
+2213,Unnamed Major Road 920074687,secondary,1
+2214,Unnamed Major Road 921930225,secondary,1
+2215,Unnamed Major Road 921930227,secondary,1
+2216,Unnamed Major Road 921930229,secondary,1
+2217,Unnamed Major Road 921930231,secondary,1
+2218,Unnamed Major Road 921930238,secondary,1
+2219,Unnamed Major Road 922051287,secondary,1
+2220,Unnamed Major Road 922051288,secondary,1
+2221,Unnamed Major Road 922051289,secondary,1
+2222,Unnamed Major Road 922051290,secondary,1
+2223,Unnamed Major Road 924167133,primary,1
+2224,Unnamed Major Road 924791029,secondary,1
+2225,Unnamed Major Road 924803771,primary,1
+2226,Unnamed Major Road 924803774,primary,1
+2227,Unnamed Major Road 925058115,secondary,1
+2228,Unnamed Major Road 925058116,secondary,1
+2229,Unnamed Major Road 925192705,secondary,1
+2230,Unnamed Major Road 925491050,primary,1
+2231,Unnamed Major Road 925491051,primary,1
+2232,Unnamed Major Road 926065397,primary,1
+2233,Unnamed Major Road 926096341,secondary,1
+2234,Unnamed Major Road 926096342,secondary,1
+2235,Unnamed Major Road 926123979,primary,1
+2236,Unnamed Major Road 926174924,primary,1
+2237,Unnamed Major Road 926174925,primary,1
+2238,Unnamed Major Road 926174926,primary,1
+2239,Unnamed Major Road 926178869,primary,1
+2240,Unnamed Major Road 926959580,primary,1
+2241,Unnamed Major Road 926959581,primary,1
+2242,Unnamed Major Road 927456072,primary,1
+2243,Unnamed Major Road 927520561,secondary,1
+2244,Unnamed Major Road 927520562,secondary,1
+2245,Unnamed Major Road 927626963,secondary,1
+2246,Unnamed Major Road 927626964,secondary,1
+2247,Unnamed Major Road 929468911,primary,1
+2248,Unnamed Major Road 929535756,secondary,1
+2249,Unnamed Major Road 929535757,secondary,1
+2250,Unnamed Major Road 930487590,primary,1
+2251,Unnamed Major Road 930566769,primary,1
+2252,Unnamed Major Road 930630038,secondary,1
+2253,Unnamed Major Road 930630039,secondary,1
+2254,Unnamed Major Road 930678496,primary,1
+2255,Unnamed Major Road 930902131,secondary,1
+2256,Unnamed Major Road 931294979,primary,1
+2257,Unnamed Major Road 931294982,primary,1
+2258,Unnamed Major Road 931294984,primary,1
+2259,Unnamed Major Road 931294985,primary,1
+2260,Unnamed Major Road 931294986,primary,1
+2261,Unnamed Major Road 931294987,primary,1
+2262,Unnamed Major Road 931302927,primary,1
+2263,Unnamed Major Road 931302928,primary,1
+2264,Unnamed Major Road 931302929,primary,1
+2265,Unnamed Major Road 931306356,primary,1
+2266,Unnamed Major Road 931306358,primary,1
+2267,Unnamed Major Road 931306359,primary,1
+2268,Unnamed Major Road 931310969,primary,1
+2269,Unnamed Major Road 931310970,primary,1
+2270,Unnamed Major Road 931345120,secondary,1
+2271,Unnamed Major Road 931378453,primary,1
+2272,Unnamed Major Road 931378454,primary,1
+2273,Unnamed Major Road 932354156,trunk,1
+2274,Unnamed Major Road 932354158,trunk,1
+2275,Unnamed Major Road 932354159,trunk,1
+2276,Unnamed Major Road 932354160,trunk,1
+2277,Unnamed Major Road 932712910,secondary,1
+2278,Unnamed Major Road 932787280,primary,1
+2279,Unnamed Major Road 933118143,secondary,1
+2280,Unnamed Major Road 933118144,secondary,1
+2281,Unnamed Major Road 933708388,primary,1
+2282,Unnamed Major Road 933708389,primary,1
+2283,Unnamed Major Road 933708390,secondary,1
+2284,Unnamed Major Road 933708391,secondary,1
+2285,Unnamed Major Road 933708392,primary,1
+2286,Unnamed Major Road 933708393,primary,1
+2287,Unnamed Major Road 933708394,primary,1
+2288,Unnamed Major Road 933708397,primary,1
+2289,Unnamed Major Road 933708400,primary,1
+2290,Unnamed Major Road 933708401,primary,1
+2291,Unnamed Major Road 933708413,primary,1
+2292,Unnamed Major Road 933708421,primary,1
+2293,Unnamed Major Road 933747190,primary,1
+2294,Unnamed Major Road 933747192,secondary,1
+2295,Unnamed Major Road 933749717,secondary,1
+2296,Unnamed Major Road 933767687,trunk,1
+2297,Unnamed Major Road 933832460,secondary,1
+2298,Unnamed Major Road 933832468,trunk,1
+2299,Unnamed Major Road 933832469,trunk,1
+2300,Unnamed Major Road 933832470,trunk,1
+2301,Unnamed Major Road 933832471,trunk,1
+2302,Unnamed Major Road 933832473,trunk,1
+2303,Unnamed Major Road 933832475,trunk,1
+2304,Unnamed Major Road 934329914,secondary,1
+2305,Unnamed Major Road 937256514,secondary,1
+2306,Unnamed Major Road 938336194,secondary,1
+2307,Unnamed Major Road 938336195,secondary,1
+2308,Unnamed Major Road 938354553,secondary,1
+2309,Unnamed Major Road 938354554,secondary,1
+2310,Unnamed Major Road 938354557,secondary,1
+2311,Unnamed Major Road 938354558,secondary,1
+2312,Unnamed Major Road 938421864,secondary,1
+2313,Unnamed Major Road 938421865,secondary,1
+2314,Unnamed Major Road 938828046,secondary,1
+2315,Unnamed Major Road 938828047,secondary,1
+2316,Unnamed Major Road 942478341,secondary,1
+2317,Unnamed Major Road 942478342,secondary,1
+2318,Unnamed Major Road 944574454,secondary,1
+2319,Unnamed Major Road 944574455,secondary,1
+2320,Unnamed Major Road 946455224,primary,1
+2321,Unnamed Major Road 946455225,primary,1
+2322,Unnamed Major Road 946712278,secondary,1
+2323,Unnamed Major Road 946712279,secondary,1
+2324,Unnamed Major Road 946712280,secondary,1
+2325,Unnamed Major Road 947588540,secondary,1
+2326,Unnamed Major Road 947588542,secondary,1
+2327,Unnamed Major Road 950042135,secondary,1
+2328,Unnamed Major Road 950042136,secondary,1
+2329,Unnamed Major Road 950042137,secondary,1
+2330,Unnamed Major Road 950042138,secondary,1
+2331,Unnamed Major Road 950042139,secondary,1
+2332,Unnamed Major Road 957394885,secondary,1
+2333,Unnamed Major Road 972980622,primary,1
+2334,Unnamed Major Road 992659389,primary,1
+2335,Unnamed Major Road 993887598,secondary,1
+2336,Usmanpura Underpass,primary,6
+2337,Vadodara Bypass,trunk,25
+2338,Vaishali Talkis road,secondary,3
+2339,Vaishnodevi Overbridge,trunk,3
+2340,Vaishnodevi Circle,primary,1
+2341,Vakil Saheb Flyover,trunk,6
+2342,Valinda Road,trunk,1
+2343,Vasna - Bhayli Main Road,secondary,5
+2344,Vasna Road,secondary,2
+2345,Vatwa Flyover,secondary,6
+2346,Vatwa Road,secondary,6
+2347,Virat Nagar Flyover,primary,6
+2348,Vishala Bridge,primary,2
+2349,Vishnagar - Mehsana -Vijapur circle,primary,4
+2350,Visnagar-Mehsana road -sh-56,trunk,3
+2351,Visnagar Road,primary,6
+2352,Visnagar road sh-56,trunk,3
+2353,VKV Road,secondary,3
+2354,Zulelal Chock,primary,1
