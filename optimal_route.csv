@@ -1,45 +1,32 @@
 sequence,from_junction,to_junction,c_id,r_id,road,road_type,predicted_traffic,distance_m,predicted_time_sec
-1,2274,2559,4322,2199,Unnamed Major Road 905302435,primary,9.03,939.61,135.18
-2,2559,2273,4320,2199,Unnamed Major Road 905302435,primary,9.02,6.43,1.0
-3,2273,316,4318,2198,Unnamed Major Road 905302433,secondary,9.03,9.0,1.71
-4,316,2272,3750,1708,Unnamed Major Road 29340300,primary,9.02,32.94,4.82
-5,2272,1888,3748,1708,Unnamed Major Road 29340300,primary,9.06,8.61,1.29
-6,1888,2276,3749,1708,Unnamed Major Road 29340300,primary,9.03,830.52,116.14
-7,2276,8,2200,543,Unnamed Major Road 1201249018,primary,9.06,17.8,2.74
-8,8,315,3192,1335,Unnamed Major Road 169444395,primary,9.03,884.52,124.59
-9,315,902,3193,1336,Unnamed Major Road 169444414,primary,9.03,60.55,8.36
-10,902,3153,648,182,Naroda Patia Circle,primary,9.04,10.31,1.49
-11,3153,1292,649,182,Naroda Patia Circle,primary,9.06,6.96,1.05
-12,1292,7,657,183,Naroda Road,primary,9.03,1788.66,240.38
-13,7,2720,653,183,Naroda Road,primary,9.03,989.54,146.12
-14,2720,2719,652,183,Naroda Road,primary,9.03,524.97,71.61
-15,2719,2152,658,183,Naroda Road,primary,9.03,1912.38,260.91
-16,2152,2706,594,166,Manubhai Parmar Overbridge,primary,9.03,214.96,30.13
-17,2706,1992,488,139,Kalupur Overbridge,primary,9.03,229.22,32.6
-18,1992,159,656,183,Naroda Road,primary,9.03,298.44,41.17
-19,159,239,2010,421,Station Road,primary,9.03,408.45,58.93
-20,239,241,2009,421,Station Road,primary,9.03,44.87,6.0
-21,241,2710,498,141,Kasturba Gandhi Road,primary,9.04,7.82,1.1
-22,2710,238,496,141,Kasturba Gandhi Road,primary,9.0,23.88,3.33
-23,238,763,497,141,Kasturba Gandhi Road,primary,9.03,478.59,67.01
-24,763,762,3100,1269,Unnamed Major Road 167956385,primary,9.03,63.43,9.04
-25,762,759,500,141,Kasturba Gandhi Road,primary,9.03,494.62,67.99
-26,759,3144,3096,1268,Unnamed Major Road 167954194,primary,9.03,3.51,1.0
-27,3144,264,3574,1556,Unnamed Major Road 180560369,secondary,9.03,182.27,34.68
-28,264,2699,3871,1809,Unnamed Major Road 36931863,secondary,9.02,13.68,2.59
-29,2699,775,3874,1809,Unnamed Major Road 36931863,secondary,9.05,15.77,3.09
-30,775,1300,3573,1555,Unnamed Major Road 180560366,secondary,9.03,1493.09,284.42
-31,1300,1301,352,84,Dudheshwar Circle,secondary,9.03,5.01,1.0
-32,1301,1303,354,84,Dudheshwar Circle,secondary,9.03,8.95,1.72
-33,1303,1304,355,84,Dudheshwar Circle,secondary,9.03,8.94,1.74
-34,1304,1295,3570,1552,Unnamed Major Road 180556660,secondary,9.03,12.21,2.45
-35,1295,1298,1137,265,Rishi Dadhichi Bridge,secondary,9.03,749.41,142.68
-36,1298,737,3567,1549,Unnamed Major Road 180554991,secondary,9.03,196.25,34.82
-37,737,743,230,31,Ashram Road,primary,9.03,1678.07,231.63
-38,743,496,235,31,Ashram Road,primary,9.03,263.33,38.27
-39,496,497,1155,268,RTO Circle,primary,9.03,12.2,1.83
-40,497,750,275,52,Chimanbhai patel Flyover,primary,9.03,1264.4,177.81
-41,750,753,3075,1259,Unnamed Major Road 167611609,primary,9.06,8.73,1.3
-42,753,752,3077,1259,Unnamed Major Road 167611609,primary,9.06,19.51,2.75
-43,752,2477,632,174,Motera- chandkheda road,primary,9.03,30.98,4.5
-44,2477,145,634,174,Motera- chandkheda road,primary,9.03,1419.94,206.37
+1,2591,2481,2391,711,Unnamed Major Road 1258165948,primary,3.49,15.47,1.06
+2,2481,1741,2390,710,Unnamed Major Road 1258165947,secondary,3.47,11.84,1.08
+3,1741,1188,3882,1814,Unnamed Major Road 373496700,secondary,3.46,27.77,2.62
+4,1188,2563,3779,1731,Unnamed Major Road 317796285,primary,3.55,320.26,25.71
+5,2563,839,3165,1316,Unnamed Major Road 168151367,secondary,3.56,826.82,85.82
+6,839,2588,1970,415,Sola Overbridge,trunk,3.52,457.52,27.53
+7,2588,2561,2195,541,Unnamed Major Road 1200779825,secondary,3.54,166.73,17.95
+8,2561,2068,2460,763,Unnamed Major Road 1268598734,secondary,3.52,277.38,29.27
+9,2068,2515,2463,765,Unnamed Major Road 1268598736,secondary,3.48,18.17,1.72
+10,2515,2011,3164,1315,Unnamed Major Road 168151366,secondary,3.42,1152.65,107.46
+11,2011,2587,3163,1315,Unnamed Major Road 168151366,secondary,3.52,574.72,61.41
+12,2587,170,1288,297,SG Highway,trunk,3.53,264.44,16.03
+13,170,169,407,107,Gota-Chokdi Flyover,trunk,3.59,1058.73,64.88
+14,169,1664,1285,297,SG Highway,trunk,3.42,1345.61,69.2
+15,1664,1906,1284,297,SG Highway,trunk,3.47,11.32,1.0
+16,1906,2488,1289,297,SG Highway,trunk,3.47,1805.38,96.48
+17,2488,2293,4513,2339,Vaishnodevi Overbridge,trunk,3.44,1271.3,64.19
+18,2293,2586,710,199,NH147,trunk,3.5,33.17,1.78
+19,2586,175,711,199,NH147,trunk,3.52,68.48,4.21
+20,175,2532,1263,290,Sarkhej-Gandhinagar Highway,trunk,3.47,1756.92,93.72
+21,2532,2533,1262,290,Sarkhej-Gandhinagar Highway,trunk,3.59,1038.78,63.04
+22,2533,172,1264,290,Sarkhej-Gandhinagar Highway,trunk,3.53,285.25,16.81
+23,172,174,713,199,NH147,trunk,3.47,1571.44,81.5
+24,174,2528,1256,290,Sarkhej-Gandhinagar Highway,trunk,3.52,598.24,35.71
+25,2528,2526,2133,485,Unnamed Major Road 1083987822,primary,3.52,623.05,49.94
+26,2526,2249,2119,472,Unnamed Major Road 1079215609,secondary,3.47,93.23,8.52
+27,2249,2250,4299,2179,Unnamed Major Road 903290822,secondary,3.47,1891.69,174.03
+28,2250,2251,4298,2178,Unnamed Major Road 903290821,secondary,3.47,58.13,5.43
+29,2251,2230,2132,484,Unnamed Major Road 1083985561,secondary,3.56,1001.69,108.59
+30,2230,2544,2138,488,Unnamed Major Road 1083987978,secondary,3.46,28.26,2.61
+31,2544,1775,3926,1848,Unnamed Major Road 389829386,secondary,3.52,538.18,58.77
