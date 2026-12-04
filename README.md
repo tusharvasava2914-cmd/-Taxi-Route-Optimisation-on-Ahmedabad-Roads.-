@@ -52,6 +52,99 @@ Taxi Route Optimisation system.
 | Route Optimisation | Route calculation and optimisation |
 | Machine Learning | Trained model and prediction components |
 | Web Application | Application interface and route presentation |
+## 🧠 Algorithms and Machine Learning Methodology
+
+### 1. Route Optimisation – Dijkstra's Algorithm
+
+The project represents Ahmedabad's road network as a weighted graph using NetworkX.
+
+- **Nodes:** Represent road junctions.
+- **Edges:** Represent connections between road junctions.
+- **Edge weights:** Represent predicted travel duration in seconds.
+- **Pathfinding:** NetworkX's `shortest_path()` function calculates the minimum-weight route between the selected starting and destination junctions.
+
+The routing engine uses predicted travel duration as the optimisation weight rather than simply selecting the shortest geographical distance.
+
+**Route optimisation workflow:**
+
+1. Identify the starting and destination landmarks.
+2. Map both landmarks to their associated road junctions.
+3. Construct a weighted road network.
+4. Assign predicted travel duration to road connections.
+5. Calculate the minimum-cost path.
+6. Calculate total distance and estimated travel time.
+7. Display the optimised route on the interactive map.
+
+### 2. Machine Learning Models
+
+The project implements two separate regression tasks:
+
+**A. Travel-Time Prediction**
+
+Target variable: `duration_sec`
+
+Models evaluated:
+- Random Forest Regressor
+- Histogram Gradient Boosting Regressor
+
+The models estimate travel duration using the available dataset features.
+
+The best-performing model is selected based on Root Mean Squared Error (RMSE) and saved as `best_model.pkl`.
+
+**B. Traffic Prediction**
+
+Target variable: `traffic`
+
+The traffic model uses available input features such as:
+- Hour of the day
+- Day of the week
+- Road type
+
+The traffic prediction is restricted to a scale of 0–10.
+
+Models evaluated:
+- Random Forest Regressor
+- Histogram Gradient Boosting Regressor
+
+The selected model and its feature information are saved in `traffic_model.pkl`.
+
+### 3. Model Training and Evaluation
+
+The training pipeline includes:
+
+1. Loading the dataset using Pandas.
+2. Sampling up to 200,000 records.
+3. Removing identifier columns and missing values.
+4. Splitting the data into training (80%) and testing (20%) sets.
+5. Training and evaluating regression models.
+6. Comparing model performance.
+7. Saving the best-performing models using Joblib.
+
+**Evaluation metrics:**
+
+| Metric | Purpose |
+|---|---|
+| MAE | Mean Absolute Error |
+| RMSE | Root Mean Squared Error |
+| R² | Coefficient of Determination |
+
+### 4. Model Files
+
+| File | Purpose |
+|---|---|
+| `best_model.pkl` | Travel-time prediction model |
+| `traffic_model.pkl` | Traffic prediction model |
+| `model_comparison.csv` | Travel-time model comparison |
+| `traffic_model_comparison.csv` | Traffic model comparison |
+| `feature_importance.csv` | Travel-time feature importance |
+
+### 5. Combined Optimisation Approach
+
+The project combines machine learning and graph-based pathfinding.
+
+Machine learning estimates travel duration and traffic conditions, while the weighted graph algorithm uses predicted travel duration to identify an efficient route.
+
+This approach combines predictive modelling with graph-based route optimisation for Ahmedabad's road network.
 
 ## 📂 Project Structure
 
