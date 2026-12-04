@@ -7,6 +7,15 @@ An intelligent road-network and taxi route optimisation project focused on Ahmed
 This project focuses on analysing Ahmedabad's road network and developing a system for taxi route optimisation using road-network data, Python programming and machine learning.
 
 The project includes road geometry processing, junction identification, landmark mapping, traffic datasets and route optimisation components.
+## 🖥️ Application Screenshots
+
+### Main Dashboard
+
+![Taxi Route Optimisation Dashboard](screenshots/dashboard.png)
+
+### Optimised Route Results
+
+![Optimised Taxi Route](screenshots/route-results.png)
 
 ## 🎯 Project Objectives
 
